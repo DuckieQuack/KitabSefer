@@ -1,0 +1,44 @@
+[
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Meat & Slaughter (Shechita)",
+    "rule": "Requires animals with split hooves that chew their cud, slaughtered by a trained shochet, soaked and salted to remove blood. Never mixed with dairy.",
+    "shared": "Kosher meat is generally accepted as lawful by many Muslim scholars, though halal meat without kosher supervision is not kosher."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Meat & Slaughter (Dhabihah)",
+    "rule": "Requires lawful animals slaughtered cleanly with God's name invoked and blood drained. Pork and intoxicants are strictly prohibited.",
+    "shared": "Both traditions forbid pork, blood, and carrion, and require humane rapid slaughter."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Fresh Fish, Produce & Grains",
+    "rule": "Plain fruits, vegetables, grains, and fish with fins and scales (such as salmon, tuna, or cod) cooked in clean, alcohol-free cookware satisfy both rules.",
+    "shared": "Safest universal option when hosting observant Jewish and Muslim guests together."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Wine, Grape Juice & Cooking Alcohol",
+    "rule": "Kosher wine is permitted in Judaism but prohibited in Islam due to alcohol content; unfermented grape juice or sparkling cider works for both.",
+    "shared": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Gelatin & Rennet",
+    "rule": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork-derived gelatin is not kosher.",
+    "shared": "Plant-based agar-agar or certified kosher fish gelatin works for both."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Gelatin & Vanilla Extract",
+    "rule": "Gelatin must come from halal bovine, marine, or plant sources. Alcohol-free vanilla flavorings are preferred over ethanol extracts.",
+    "shared": "Choose alcohol-free vanilla powder/paste and plant-based thickeners for shared desserts."
+  }
+]
