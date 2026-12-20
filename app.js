@@ -577,12 +577,53 @@ applyLanguage(currentLang);
 renderNotes();
 renderBookmarks();
 
+let userZip = localStorage.getItem('kitabsefer_zip') || '13901';
+
+function renderWorshipFooter() {
+  const grid = document.getElementById('worship-grid');
+  const label = document.getElementById('active-zip-label');
+  if (!grid || !DATA.worship) return;
+
+  const prefix = userZip.slice(0, 3);
+  if (label) label.textContent = `(Area: ${userZip})`;
+
+  const localMatches = DATA.worship.filter(w => w.zipPrefix === prefix || w.zip === userZip);
+  const fallback = DATA.worship.filter(w => w.zipPrefix === 'default');
+  const list = localMatches.length > 0 ? [...localMatches, ...fallback] : fallback;
+
+  grid.innerHTML = list.map(w => `
+    <article class="card" data-tradition="${w.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${w.tradition}-tag">${w.tradition === 'both' ? 'Sponsored Spot' : w.tradition.toUpperCase()}</div>
+        <span class="muted" style="font-size:0.75rem;">Zip ${w.zipPrefix === 'default' ? 'All' : w.zipPrefix + 'xx'}</span>
+      </div>
+      <h3>${w.name}</h3>
+      <p style="margin-top:0.35rem; font-size:0.9rem;">${w.serviceTimes}</p>
+      <p class="muted" style="margin-top:0.25rem;">${w.address}</p>
+      ${w.url ? `<a href="${w.url}" target="_blank" rel="noopener" class="worship-link">Visit / Service Info →</a>` : ''}
+    </article>
+  `).join('');
+}
+
+document.getElementById('save-zip-btn')?.addEventListener('click', () => {
+  const val = document.getElementById('zip-input').value.trim().replace(/\D/g, '').slice(0, 5);
+  if (val.length < 3) return;
+  userZip = val;
+  localStorage.setItem('kitabsefer_zip', userZip);
+  renderWorshipFooter();
+});
+
+const zipInputEl = document.getElementById('zip-input');
+if (zipInputEl) zipInputEl.value = userZip;
+
 Promise.all([
   fetch('./data/texts.json').then(r => r.json()),
   fetch('./data/dietary.json').then(r => r.json()),
   fetch('./data/stories.json').then(r => r.json()),
-  fetch('./data/calendars.json').then(r => r.json()).catch(() => [])
-]).then(([texts, dietary, stories, calendars]) => {
-  DATA = { texts, dietary, stories, calendars };
+  fetch('./data/calendars.json').then(r => r.json()).catch(() => []),
+  fetch('./data/worship.json').then(r => r.json()).catch(() => [])
+]).then(([texts, dietary, stories, calendars, worship]) => {
+  DATA = { texts, dietary, stories, calendars, worship };
   renderAllLists();
+  renderWorshipFooter();
 }).catch(err => console.error('Offline data load error:', err));
