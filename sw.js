@@ -1,28 +1,24 @@
-const CACHE_NAME = 'kitabsefer-v9';
-const ASSETS = [
-  './',
-  './index.html',
-  './styles.css',
-  './app.js',
-  './manifest.json',
-  './privacy.html',
-  './icon-512.jpg',
-  './data/solar.js',
-  './data/texts.json',
-  './data/dietary.json',
-  './data/stories.json',
-  './data/calendars.json'
-];
-
-self.addEventListener('install', event => {
-  self.skipWaiting();
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS))
-  );
-});
-
-self.addEventListener('fetch', event => {
-  event.respondWith(
-    caches.match(event.request).then(cached => cached || fetch(event.request))
-  );
-});
+{
+  "name": "KitabSefer — Dual-Tradition Study & Daily Guide",
+  "short_name": "KitabSefer",
+  "description": "Offline-first Jewish (Halakha) and Islamic (Shariah/Fiqh) prayer times, texts, calendars, and dietary guide.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0b1120",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
