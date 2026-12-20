@@ -13,6 +13,7 @@
     <div class="brand">
       <h1>KitabSefer</h1>
       <span class="subtitle" data-i18n="subtitle">סֵפֶר • كِتَاب — Offline-Ready Companion</span>
+      <div id="user-greeting" class="greeting-line"></div>
     </div>
     <div class="header-actions">
       <select id="lang-select" class="action-btn" aria-label="Language">
@@ -43,6 +44,16 @@
     <button class="tab-btn" data-tab="dietary" data-i18n="tab_dietary">Dietary & Table</button>
     <button class="tab-btn" data-tab="stories" data-i18n="tab_stories">Shared Stories</button>
   </nav>
+
+  <!-- Friendly Optional Welcome Card -->
+  <section id="welcome-banner" class="welcome-card" style="display:none;">
+    <p><strong data-i18n="welcome_title">Welcome to KitabSefer!</strong> <span data-i18n="welcome_prompt">What should we call you?</span></p>
+    <div class="welcome-controls">
+      <input type="text" id="user-name-input" data-i18n-placeholder="name_placeholder" placeholder="Enter your name..." maxlength="30" />
+      <button id="save-name-btn" class="action-btn" data-i18n="save_btn">Save</button>
+      <button id="skip-name-btn" class="tab-btn" data-i18n="skip_btn">Skip</button>
+    </div>
+  </section>
 
   <!-- Main Content Area controlled by data-filter="both|jewish|islam" -->
   <main id="app-main" data-filter="both">
