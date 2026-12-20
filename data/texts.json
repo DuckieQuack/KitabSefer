@@ -1,0 +1,44 @@
+[
+  {
+    "tradition": "jewish",
+    "source": "Torah • Deuteronomy 6:4",
+    "script": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
+    "text": "Hear, O Israel: The Lord is our God, the Lord is One.",
+    "law": "Core declaration of strict monotheism recited morning and evening."
+  },
+  {
+    "tradition": "islam",
+    "source": "Quran • Surah Al-Ikhlas 112:1",
+    "script": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+    "text": "Say, \"He is Allah, [who is] One.\"",
+    "law": "Foundational chapter defining pure monotheism (Tawhid)."
+  },
+  {
+    "tradition": "jewish",
+    "source": "Talmud • Shabbat 31a",
+    "script": "דַּעֲלָךְ סְנֵי לְחַבְרָךְ לָא תַּעֲבֵיד",
+    "text": "What is hateful to you, do not do to your fellow.",
+    "law": "Hillel’s foundational ethical principle summarizing interpersonal Torah law."
+  },
+  {
+    "tradition": "islam",
+    "source": "Hadith • Sahih al-Bukhari 13",
+    "script": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+    "text": "None of you truly believes until he loves for his brother what he loves for himself.",
+    "law": "Core principle of Islamic social ethics and neighborly duty."
+  },
+  {
+    "tradition": "jewish",
+    "source": "Leviticus 19:18",
+    "script": "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ",
+    "text": "You shall love your neighbor as yourself.",
+    "law": "Foundational commandment governing charity, hospitality, and community care."
+  },
+  {
+    "tradition": "islam",
+    "source": "Quran • Surah Al-Ma'idah 5:32",
+    "script": "وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
+    "text": "And whoever saves one life—it is as if he had saved mankind entirely.",
+    "law": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5)."
+  }
+]
