@@ -41,12 +41,142 @@
   },
   {
     "tradition": "both",
+    "title": "Noah (Noach / Nuh) & the Covenant of Creation",
+    "summary": "Both texts recount Noah building the Ark through generations of warning, preserving life through the flood, and renewing humanity's covenant with God."
+  },
+  {
+    "tradition": "both",
+    "title": "Jacob (Yaakov / Yaqub) & Family Devotion",
+    "summary": "Patriarch of the Twelve Tribes whose lifelong grief for his missing son Joseph turns into joyful reunion and blessing in Egypt."
+  },
+  {
+    "tradition": "both",
+    "title": "Aaron (Aharon / Harun) & Peacemaking",
+    "summary": "Brother and spokesman alongside Moses, remembered in Jewish tradition as a lover and pursuer of peace and in the Quran as a righteous prophet."
+  },
+  {
+    "tradition": "both",
+    "title": "Elijah (Eliyahu / Ilyas) & Moral Courage",
+    "summary": "Prophet who stood firm against idolatry and injustice, honored in Passover traditions and praised among the righteous prophets in the Quran."
+  },
+  {
+    "tradition": "both",
+    "title": "Elisha (Elisha / Al-Yasa) & Compassion",
+    "summary": "Successor to Elijah who healed the sick, fed the hungry, and mentored communities in faithfulness and generosity."
+  },
+  {
+    "tradition": "both",
+    "title": "Zechariah (Zecharyah / Zakariya) & Answered Prayer",
+    "summary": "Elderly priest whose sincere prayer for a child is answered with the birth of John (Yochanan / Yahya), demonstrating that hope is never too late."
+  },
+  {
+    "tradition": "both",
     "title": "The Constitution of Medina (622 CE)",
     "summary": "Historic civic charter drafted in Medina establishing mutual defense, religious freedom, and legal autonomy among Muslim and Jewish communities."
   },
   {
     "tradition": "both",
-    "title": "Maimonides (Rambam) & the Golden Age of Al-Andalus",
-    "summary": "Centuries of shared scholarship in Cordoba, Granada, and Cairo where Jewish and Muslim physicians, astronomers, and philosophers worked side by side."
+    "title": "Maimonides (Rambam) & the Court of Saladin",
+    "summary": "In 12th-century Cairo, Jewish philosopher and legal scholar Moses Maimonides served as royal physician to Saladin's court while authoring landmark works in Judeo-Arabic."
+  },
+  {
+    "tradition": "both",
+    "title": "The Golden Age of Cordoba & Al-Andalus",
+    "summary": "Centuries in Islamic Spain where Jewish and Muslim poets, astronomers, physicians, and translators collaborated to preserve classical science and philosophy."
+  },
+  {
+    "tradition": "both",
+    "title": "Hasdai ibn Shaprut & Caliph Abd al-Rahman III",
+    "summary": "10th-century Jewish physician and diplomat in Cordoba who fostered international peace treaties and supported both Hebrew and Arabic scholarship."
+  },
+  {
+    "tradition": "both",
+    "title": "Samuel ha-Nagid (Shmuel HaNagid) of Granada",
+    "summary": "11th-century Hebrew poet, Talmudic scholar, and grand vizier in Granada who bridged civic leadership and literary excellence across communities."
+  },
+  {
+    "tradition": "both",
+    "title": "Solomon ibn Gabirol & Bahya ibn Paquda",
+    "summary": "11th-century Jewish philosophers in Zaragoza who wrote ethical classics in Arabic—such as Duties of the Heart—engaging deeply with Sufi and Islamic ethics."
+  },
+  {
+    "tradition": "both",
+    "title": "The House of Wisdom (Bayt al-Hikmah) in Baghdad",
+    "summary": "9th-century Baghdad academy where Muslim, Jewish, and Christian scholars translated Greek, Persian, and Indian texts into Arabic and Hebrew."
+  },
+  {
+    "tradition": "both",
+    "title": "Saadia Gaon & Arabic Bible Translation (Tafsir)",
+    "summary": "10th-century scholar in Baghdad who translated the Hebrew Bible into literary Arabic, making scripture accessible across the Middle East."
+  },
+  {
+    "tradition": "both",
+    "title": "Sultan Bayezid II & 1492 Ottoman Welcome",
+    "summary": "When Jews were expelled from Spain in 1492, Ottoman Sultan Bayezid II dispatched ships to welcome tens of thousands of refugees into Istanbul, Thessaloniki, and Izmir."
+  },
+  {
+    "tradition": "both",
+    "title": "The Cairo Geniza & Mediterranean Trade Partnerships",
+    "summary": "Over 300,000 medieval manuscripts preserved in Cairo's Ben Ezra Synagogue documenting centuries of joint business ventures and neighborly letters between Jews and Muslims."
+  },
+  {
+    "tradition": "both",
+    "title": "King Mohammed V of Morocco During WWII",
+    "summary": "During the Vichy regime in World War II, Sultan Mohammed V refused anti-Jewish decrees and protected Morocco's Jewish citizens as equal subjects of the crown."
+  },
+  {
+    "tradition": "both",
+    "title": "The Grand Mosque of Paris Rescue Network",
+    "summary": "During Nazi occupation in WWII, Rector Si Kaddour Benghabrit and the Grand Mosque of Paris sheltered Jewish families and issued protective certificates."
+  },
+  {
+    "tradition": "both",
+    "title": "Besa: Albanian Muslim Rescue During the Holocaust",
+    "summary": "Guided by the traditional code of honor (Besa) and Islamic hospitality, Albanian families sheltered thousands of Jews—making Albania the only European nation whose Jewish population grew during WWII."
+  },
+  {
+    "tradition": "both",
+    "title": "Khaled Abdul-Wahab in Tunisia",
+    "summary": "Tunisian Muslim landowner who hid several Jewish families on his rural farm during the German occupation of Tunisia, saving two dozen lives."
+  },
+  {
+    "tradition": "both",
+    "title": "Selahattin Ülkümen on the Island of Rhodes",
+    "summary": "Turkish Muslim diplomat who risked his life in 1944 to rescue dozens of Jewish families from deportation on the Greek island of Rhodes."
+  },
+  {
+    "tradition": "both",
+    "title": "Ibn Kammuna's Comparative Philosophy in Baghdad",
+    "summary": "13th-century Jewish physician and philosopher in Baghdad who wrote respectful comparative treatises examining Judaism, Islam, and Christianity."
+  },
+  {
+    "tradition": "both",
+    "title": "Abraham Maimonides & Spiritual Devotion",
+    "summary": "Son of Maimonides and leader of Egyptian Jewry who praised the sincerity of Islamic prayer postures and humility in his ethical writings."
+  },
+  {
+    "tradition": "both",
+    "title": "Dona Gracia Nasi & Ottoman Civic Philanthropy",
+    "summary": "16th-century philanthropist who worked with Ottoman authorities to establish safe havens, hospitals, and printing presses across Istanbul and Tiberias."
+  },
+  {
+    "tradition": "both",
+    "title": "Shared Sacred Music: Maqam & Piyyut",
+    "summary": "For centuries across Syria, Iraq, Morocco, and Yemen, Jewish liturgical poets (paytanim) composed Hebrew hymns set to classical Arabic musical modes (maqamat)."
+  },
+  {
+    "tradition": "both",
+    "title": "Joint Disaster Relief & Community Kitchens",
+    "summary": "Modern Muslim and Jewish volunteer groups worldwide regularly partner after earthquakes, hurricanes, and floods to run kosher-and-halal mobile kitchens."
+  },
+  {
+    "tradition": "both",
+    "title": "University Halal-Kosher Dining Coalitions",
+    "summary": "Across North American campuses, Muslim and Jewish student associations frequently team up to advocate for shared kosher-halal dining halls and prayer spaces."
+  },
+  {
+    "tradition": "both",
+    "title": "The Sisterhood of Salaam Shalom",
+    "summary": "Grassroots chapters of Muslim and Jewish women building lasting friendships, studying texts together, and leading local community service projects."
   }
 ]
