@@ -88,6 +88,13 @@
         <h2 data-i18n="texts_heading">Sacred Texts & Legal Rulings</h2>
         <input type="search" id="text-search" data-i18n-placeholder="search_texts" placeholder="Search Torah, Talmud, Quran, Fiqh..." />
       </div>
+      <div id="text-chips" style="display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.6rem 0;">
+        <button class="filter-btn active" data-chip="all">All Sources</button>
+        <button class="filter-btn" data-tradition="jewish" data-chip="torah">Torah & Psalms</button>
+        <button class="filter-btn" data-tradition="jewish" data-chip="halakha">Halakha & Avot</button>
+        <button class="filter-btn" data-tradition="islam" data-chip="quran">Quran</button>
+        <button class="filter-btn" data-tradition="islam" data-chip="hadith">Hadith</button>
+      </div>
       <div id="texts-grid" class="tradition-grid"></div>
     </section>
     <!-- TAB 3: CALENDARS -->
