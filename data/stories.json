@@ -6,6 +6,11 @@
   },
   {
     "tradition": "both",
+    "title": "Hagar (Hagar / Hajar) & the Desert Spring",
+    "summary": "Alone in the wilderness with young Ishmael, Hagar's desperate search for water is answered by divine mercy—mirrored in the Torah's well of Beer-lahai-roi and Islam's spring of Zamzam."
+  },
+  {
+    "tradition": "both",
     "title": "Joseph (Yosef / Yusuf) & Reconciliation",
     "summary": "Sold into Egypt by his brothers, Joseph rises through wisdom to save the region from famine and forgives his family—featured in Genesis and Surah Yusuf."
   },
@@ -16,12 +21,32 @@
   },
   {
     "tradition": "both",
+    "title": "David (Dovid / Dawud) & the Psalms (Tehillim / Zabur)",
+    "summary": "Honored in both traditions as a courageous shepherd-king and poet whose sacred songs of praise and repentance remain central to devotion."
+  },
+  {
+    "tradition": "both",
     "title": "Solomon (Shlomo / Sulayman) & Queen of Sheba",
     "summary": "Celebrated across both traditions as a wise, just monarch whose dialogue with the Queen of Sheba ends in mutual respect and devotion to the One God."
   },
   {
     "tradition": "both",
-    "title": "The Golden Age of Al-Andalus & Medina Charter",
-    "summary": "Historical milestones of civic cooperation, shared scholarship, and mutual legal protection between Muslim and Jewish communities."
+    "title": "Jonah (Yonah / Yunus) & Divine Mercy",
+    "summary": "Delivered from the depths after sincere repentance, Jonah witnesses an entire city forgiven when its people turn back toward righteousness."
+  },
+  {
+    "tradition": "both",
+    "title": "Job (Iyov / Ayyub) & Steadfast Patience",
+    "summary": "Tested by profound loss and illness, Job holds fast to faith in God and is ultimately restored with health, family, and double blessing."
+  },
+  {
+    "tradition": "both",
+    "title": "The Constitution of Medina (622 CE)",
+    "summary": "Historic civic charter drafted in Medina establishing mutual defense, religious freedom, and legal autonomy among Muslim and Jewish communities."
+  },
+  {
+    "tradition": "both",
+    "title": "Maimonides (Rambam) & the Golden Age of Al-Andalus",
+    "summary": "Centuries of shared scholarship in Cordoba, Granada, and Cairo where Jewish and Muslim physicians, astronomers, and philosophers worked side by side."
   }
 ]
