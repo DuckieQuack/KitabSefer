@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kitabsefer-v6';
+const CACHE_NAME = 'kitabsefer-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -10,7 +10,8 @@ const ASSETS = [
   './data/solar.js',
   './data/texts.json',
   './data/dietary.json',
-  './data/stories.json'
+  './data/stories.json',
+  './data/calendars.json'
 ];
 
 self.addEventListener('install', event => {
