@@ -4,699 +4,1299 @@
     "badge": "Kashrut",
     "topic": "Meat & Slaughter (Shechita)",
     "rule": "Requires animals with split hooves that chew their cud, slaughtered by a trained shochet, soaked and salted to remove blood. Never mixed with dairy.",
-    "shared": "Kosher meat is generally accepted as lawful by many Muslim scholars, though halal meat without kosher supervision is not kosher."
+    "shared": "Kosher meat is generally accepted as lawful by many Muslim scholars, though halal meat without kosher supervision is not kosher.",
+    "topic_he": "Meat & Slaughter (Shechita)",
+    "topic_ar": "Meat & Slaughter (Shechita)",
+    "rule_he": "Requires animals with split hooves that chew their cud, slaughtered by a trained shochet, soaked and salted to remove blood. Never mixed with dairy.",
+    "rule_ar": "Requires animals with split hooves that chew their cud, slaughtered by a trained shochet, soaked and salted to remove blood. Never mixed with dairy.",
+    "shared_he": "Kosher meat is generally accepted as lawful by many Muslim scholars, though halal meat without kosher supervision is not kosher.",
+    "shared_ar": "Kosher meat is generally accepted as lawful by many Muslim scholars, though halal meat without kosher supervision is not kosher."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Meat & Slaughter (Dhabihah)",
     "rule": "Requires lawful animals slaughtered cleanly with God's name invoked and blood drained. Pork and intoxicants are strictly prohibited.",
-    "shared": "Both traditions forbid pork, blood, and carrion, and require humane rapid slaughter."
+    "shared": "Both traditions forbid pork, blood, and carrion, and require humane rapid slaughter.",
+    "topic_he": "Meat & Slaughter (Dhabihah)",
+    "topic_ar": "Meat & Slaughter (Dhabihah)",
+    "rule_he": "Requires lawful animals slaughtered cleanly with God's name invoked and blood drained. Pork and intoxicants are strictly prohibited.",
+    "rule_ar": "Requires lawful animals slaughtered cleanly with God's name invoked and blood drained. Pork and intoxicants are strictly prohibited.",
+    "shared_he": "Both traditions forbid pork, blood, and carrion, and require humane rapid slaughter.",
+    "shared_ar": "Both traditions forbid pork, blood, and carrion, and require humane rapid slaughter."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Fresh Fish, Produce & Grains",
     "rule": "Plain fruits, vegetables, grains, and fish with fins and scales (such as salmon, tuna, or cod) cooked in clean, alcohol-free cookware satisfy both rules.",
-    "shared": "Safest universal option when hosting observant Jewish and Muslim guests together."
+    "shared": "Safest universal option when hosting observant Jewish and Muslim guests together.",
+    "topic_he": "Fresh Fish, Produce & Grains",
+    "topic_ar": "Fresh Fish, Produce & Grains",
+    "rule_he": "Plain fruits, vegetables, grains, and fish with fins and scales (such as salmon, tuna, or cod) cooked in clean, alcohol-free cookware satisfy both rules.",
+    "rule_ar": "Plain fruits, vegetables, grains, and fish with fins and scales (such as salmon, tuna, or cod) cooked in clean, alcohol-free cookware satisfy both rules.",
+    "shared_he": "Safest universal option when hosting observant Jewish and Muslim guests together.",
+    "shared_ar": "Safest universal option when hosting observant Jewish and Muslim guests together."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Shellfish & Bottom-Feeders",
     "rule": "Shrimp, crab, lobster, and oysters are strictly forbidden in Kashrut and prohibited in certain Islamic legal schools (such as Hanafi).",
-    "shared": "Stick to scaled fish (salmon, trout, tilapia, tuna) when serving seafood to mixed-faith guests."
+    "shared": "Stick to scaled fish (salmon, trout, tilapia, tuna) when serving seafood to mixed-faith guests.",
+    "topic_he": "Shellfish & Bottom-Feeders",
+    "topic_ar": "Shellfish & Bottom-Feeders",
+    "rule_he": "Shrimp, crab, lobster, and oysters are strictly forbidden in Kashrut and prohibited in certain Islamic legal schools (such as Hanafi).",
+    "rule_ar": "Shrimp, crab, lobster, and oysters are strictly forbidden in Kashrut and prohibited in certain Islamic legal schools (such as Hanafi).",
+    "shared_he": "Stick to scaled fish (salmon, trout, tilapia, tuna) when serving seafood to mixed-faith guests.",
+    "shared_ar": "Stick to scaled fish (salmon, trout, tilapia, tuna) when serving seafood to mixed-faith guests."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Wine, Grape Juice & Cooking Alcohol",
     "rule": "Kosher wine is permitted in Judaism but prohibited in Islam due to alcohol content; unfermented grape juice or sparkling cider works for both.",
-    "shared": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal."
+    "shared": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal.",
+    "topic_he": "Wine, Grape Juice & Cooking Alcohol",
+    "topic_ar": "Wine, Grape Juice & Cooking Alcohol",
+    "rule_he": "Kosher wine is permitted in Judaism but prohibited in Islam due to alcohol content; unfermented grape juice or sparkling cider works for both.",
+    "rule_ar": "Kosher wine is permitted in Judaism but prohibited in Islam due to alcohol content; unfermented grape juice or sparkling cider works for both.",
+    "shared_he": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal.",
+    "shared_ar": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Cheese & Dairy Products",
     "rule": "Kosher cheese requires certified microbial or kosher rennet; Halal cheese avoids animal rennet from non-halal sources.",
-    "shared": "Certified Kosher cheese made with microbial or vegetable enzymes satisfies both standards."
+    "shared": "Certified Kosher cheese made with microbial or vegetable enzymes satisfies both standards.",
+    "topic_he": "Cheese & Dairy Products",
+    "topic_ar": "Cheese & Dairy Products",
+    "rule_he": "Kosher cheese requires certified microbial or kosher rennet; Halal cheese avoids animal rennet from non-halal sources.",
+    "rule_ar": "Kosher cheese requires certified microbial or kosher rennet; Halal cheese avoids animal rennet from non-halal sources.",
+    "shared_he": "Certified Kosher cheese made with microbial or vegetable enzymes satisfies both standards.",
+    "shared_ar": "Certified Kosher cheese made with microbial or vegetable enzymes satisfies both standards."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Meat & Dairy Separation",
     "rule": "Meat and dairy products cannot be cooked, served, or eaten together, and observant kitchens keep separate dishes, utensils, and waiting times.",
-    "shared": "Serving a plant-based (pareve) or scaled-fish menu avoids meat-and-dairy conflicts completely."
+    "shared": "Serving a plant-based (pareve) or scaled-fish menu avoids meat-and-dairy conflicts completely.",
+    "topic_he": "Meat & Dairy Separation",
+    "topic_ar": "Meat & Dairy Separation",
+    "rule_he": "Meat and dairy products cannot be cooked, served, or eaten together, and observant kitchens keep separate dishes, utensils, and waiting times.",
+    "rule_ar": "Meat and dairy products cannot be cooked, served, or eaten together, and observant kitchens keep separate dishes, utensils, and waiting times.",
+    "shared_he": "Serving a plant-based (pareve) or scaled-fish menu avoids meat-and-dairy conflicts completely.",
+    "shared_ar": "Serving a plant-based (pareve) or scaled-fish menu avoids meat-and-dairy conflicts completely."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Vanilla Extract & Flavorings",
     "rule": "Standard liquid vanilla extract contains 35%+ ethanol; many observant Muslims prefer alcohol-free glycerin extracts, vanilla bean paste, or powder.",
-    "shared": "Use pure vanilla bean powder or alcohol-free kosher vanilla extract for shared baking."
+    "shared": "Use pure vanilla bean powder or alcohol-free kosher vanilla extract for shared baking.",
+    "topic_he": "Vanilla Extract & Flavorings",
+    "topic_ar": "Vanilla Extract & Flavorings",
+    "rule_he": "Standard liquid vanilla extract contains 35%+ ethanol; many observant Muslims prefer alcohol-free glycerin extracts, vanilla bean paste, or powder.",
+    "rule_ar": "Standard liquid vanilla extract contains 35%+ ethanol; many observant Muslims prefer alcohol-free glycerin extracts, vanilla bean paste, or powder.",
+    "shared_he": "Use pure vanilla bean powder or alcohol-free kosher vanilla extract for shared baking.",
+    "shared_ar": "Use pure vanilla bean powder or alcohol-free kosher vanilla extract for shared baking."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Gelatin & Marshmallows",
     "rule": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork or non-kosher beef gelatin is not permitted.",
-    "shared": "Plant-based agar-agar or certified kosher fish gelatin works for both."
+    "shared": "Plant-based agar-agar or certified kosher fish gelatin works for both.",
+    "topic_he": "Gelatin & Marshmallows",
+    "topic_ar": "Gelatin & Marshmallows",
+    "rule_he": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork or non-kosher beef gelatin is not permitted.",
+    "rule_ar": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork or non-kosher beef gelatin is not permitted.",
+    "shared_he": "Plant-based agar-agar or certified kosher fish gelatin works for both.",
+    "shared_ar": "Plant-based agar-agar or certified kosher fish gelatin works for both."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Bread, Yeast & L-Cysteine",
     "rule": "Commercial breads sometimes use L-cysteine (dough conditioner) or mono/diglycerides from animal sources.",
-    "shared": "Look for certified Kosher Pareve breads made with plant-based oils and conditioners."
+    "shared": "Look for certified Kosher Pareve breads made with plant-based oils and conditioners.",
+    "topic_he": "Bread, Yeast & L-Cysteine",
+    "topic_ar": "Bread, Yeast & L-Cysteine",
+    "rule_he": "Commercial breads sometimes use L-cysteine (dough conditioner) or mono/diglycerides from animal sources.",
+    "rule_ar": "Commercial breads sometimes use L-cysteine (dough conditioner) or mono/diglycerides from animal sources.",
+    "shared_he": "Look for certified Kosher Pareve breads made with plant-based oils and conditioners.",
+    "shared_ar": "Look for certified Kosher Pareve breads made with plant-based oils and conditioners."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Eggs, Honey & Olive Oil",
     "rule": "Eggs from kosher/halal birds (checked for blood spots), pure honey, and extra-virgin olive oil are universally permitted in both traditions.",
-    "shared": "Mediterranean dips (hummus, baba ganoush, tahini) with fresh pita are naturally shared-table friendly."
+    "shared": "Mediterranean dips (hummus, baba ganoush, tahini) with fresh pita are naturally shared-table friendly.",
+    "topic_he": "Eggs, Honey & Olive Oil",
+    "topic_ar": "Eggs, Honey & Olive Oil",
+    "rule_he": "Eggs from kosher/halal birds (checked for blood spots), pure honey, and extra-virgin olive oil are universally permitted in both traditions.",
+    "rule_ar": "Eggs from kosher/halal birds (checked for blood spots), pure honey, and extra-virgin olive oil are universally permitted in both traditions.",
+    "shared_he": "Mediterranean dips (hummus, baba ganoush, tahini) with fresh pita are naturally shared-table friendly.",
+    "shared_ar": "Mediterranean dips (hummus, baba ganoush, tahini) with fresh pita are naturally shared-table friendly."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Fast-Breaking Hospitality (Iftar & Break-Fast)",
     "rule": "Both traditions break fasts with water, dates, fruit, and light soups before a main meal.",
-    "shared": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities."
+    "shared": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities.",
+    "topic_he": "Fast-Breaking Hospitality (Iftar & Break-Fast)",
+    "topic_ar": "Fast-Breaking Hospitality (Iftar & Break-Fast)",
+    "rule_he": "Both traditions break fasts with water, dates, fruit, and light soups before a main meal.",
+    "rule_ar": "Both traditions break fasts with water, dates, fruit, and light soups before a main meal.",
+    "shared_he": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities.",
+    "shared_ar": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Chicken & Turkey (Poultry)",
     "rule": "Must come from non-predatory domestic birds slaughtered according to Shechita (Jewish) or Dhabihah (Islamic) laws with blood drained.",
-    "shared": "Kosher poultry satisfies both rules when prepared without dairy or alcohol."
+    "shared": "Kosher poultry satisfies both rules when prepared without dairy or alcohol.",
+    "topic_he": "Chicken & Turkey (Poultry)",
+    "topic_ar": "Chicken & Turkey (Poultry)",
+    "rule_he": "Must come from non-predatory domestic birds slaughtered according to Shechita (Jewish) or Dhabihah (Islamic) laws with blood drained.",
+    "rule_ar": "Must come from non-predatory domestic birds slaughtered according to Shechita (Jewish) or Dhabihah (Islamic) laws with blood drained.",
+    "shared_he": "Kosher poultry satisfies both rules when prepared without dairy or alcohol.",
+    "shared_ar": "Kosher poultry satisfies both rules when prepared without dairy or alcohol."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Lamb & Mutton",
     "rule": "Permitted in both traditions when slaughtered according to religious law; in Kashrut, the sciatic nerve and certain fats are removed.",
-    "shared": "Kosher lamb seasoned with herbs, garlic, and olive oil is universally shared-table friendly."
+    "shared": "Kosher lamb seasoned with herbs, garlic, and olive oil is universally shared-table friendly.",
+    "topic_he": "Lamb & Mutton",
+    "topic_ar": "Lamb & Mutton",
+    "rule_he": "Permitted in both traditions when slaughtered according to religious law; in Kashrut, the sciatic nerve and certain fats are removed.",
+    "rule_ar": "Permitted in both traditions when slaughtered according to religious law; in Kashrut, the sciatic nerve and certain fats are removed.",
+    "shared_he": "Kosher lamb seasoned with herbs, garlic, and olive oil is universally shared-table friendly.",
+    "shared_ar": "Kosher lamb seasoned with herbs, garlic, and olive oil is universally shared-table friendly."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Pork, Bacon & Ham",
     "rule": "Strictly forbidden in both Judaism (Deuteronomy 14:8) and Islam (Quran 2:173), including lard, pork gelatin, and pork-derived flavorings.",
-    "shared": "Complete agreement across both faiths—never served or used in cooking."
+    "shared": "Complete agreement across both faiths—never served or used in cooking.",
+    "topic_he": "Pork, Bacon & Ham",
+    "topic_ar": "Pork, Bacon & Ham",
+    "rule_he": "Strictly forbidden in both Judaism (Deuteronomy 14:8) and Islam (Quran 2:173), including lard, pork gelatin, and pork-derived flavorings.",
+    "rule_ar": "Strictly forbidden in both Judaism (Deuteronomy 14:8) and Islam (Quran 2:173), including lard, pork gelatin, and pork-derived flavorings.",
+    "shared_he": "Complete agreement across both faiths—never served or used in cooking.",
+    "shared_ar": "Complete agreement across both faiths—never served or used in cooking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Beef & Veal",
     "rule": "Permitted from kosher/halal-slaughtered cattle; Kashrut prohibits eating beef with dairy products and requires salting/soaking to remove blood.",
-    "shared": "Serve kosher beef dishes dairy-free (pareve sides) so both observant guests can eat."
+    "shared": "Serve kosher beef dishes dairy-free (pareve sides) so both observant guests can eat.",
+    "topic_he": "Beef & Veal",
+    "topic_ar": "Beef & Veal",
+    "rule_he": "Permitted from kosher/halal-slaughtered cattle; Kashrut prohibits eating beef with dairy products and requires salting/soaking to remove blood.",
+    "rule_ar": "Permitted from kosher/halal-slaughtered cattle; Kashrut prohibits eating beef with dairy products and requires salting/soaking to remove blood.",
+    "shared_he": "Serve kosher beef dishes dairy-free (pareve sides) so both observant guests can eat.",
+    "shared_ar": "Serve kosher beef dishes dairy-free (pareve sides) so both observant guests can eat."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Fish with Fins & Scales (Salmon, Tuna, Cod)",
     "rule": "All fish must have both fins and removable scales; fish is pareve (neutral) and may be eaten with dairy, though not cooked directly with meat.",
-    "shared": "Fresh kosher-scaled fish is universally permitted in both traditions."
+    "shared": "Fresh kosher-scaled fish is universally permitted in both traditions.",
+    "topic_he": "Fish with Fins & Scales (Salmon, Tuna, Cod)",
+    "topic_ar": "Fish with Fins & Scales (Salmon, Tuna, Cod)",
+    "rule_he": "All fish must have both fins and removable scales; fish is pareve (neutral) and may be eaten with dairy, though not cooked directly with meat.",
+    "rule_ar": "All fish must have both fins and removable scales; fish is pareve (neutral) and may be eaten with dairy, though not cooked directly with meat.",
+    "shared_he": "Fresh kosher-scaled fish is universally permitted in both traditions.",
+    "shared_ar": "Fresh kosher-scaled fish is universally permitted in both traditions."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Seafood & Marine Life",
     "rule": "Most Islamic legal schools permit all ocean creatures; the Hanafi school restricts seafood strictly to fish (excluding shrimp, crab, and lobster).",
-    "shared": "Choosing scaled fish (salmon, sea bass, trout) satisfies all Jewish and Islamic legal schools."
+    "shared": "Choosing scaled fish (salmon, sea bass, trout) satisfies all Jewish and Islamic legal schools.",
+    "topic_he": "Seafood & Marine Life",
+    "topic_ar": "Seafood & Marine Life",
+    "rule_he": "Most Islamic legal schools permit all ocean creatures; the Hanafi school restricts seafood strictly to fish (excluding shrimp, crab, and lobster).",
+    "rule_ar": "Most Islamic legal schools permit all ocean creatures; the Hanafi school restricts seafood strictly to fish (excluding shrimp, crab, and lobster).",
+    "shared_he": "Choosing scaled fish (salmon, sea bass, trout) satisfies all Jewish and Islamic legal schools.",
+    "shared_ar": "Choosing scaled fish (salmon, sea bass, trout) satisfies all Jewish and Islamic legal schools."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Rice, Quinoa & Lentils",
     "rule": "Naturally kosher and halal once rinsed and inspected for insects; during Passover, Ashkenazi Jews avoid rice and legumes (kitniyot).",
-    "shared": "Year-round staple for shared meals outside of the 8 days of Passover."
+    "shared": "Year-round staple for shared meals outside of the 8 days of Passover.",
+    "topic_he": "Rice, Quinoa & Lentils",
+    "topic_ar": "Rice, Quinoa & Lentils",
+    "rule_he": "Naturally kosher and halal once rinsed and inspected for insects; during Passover, Ashkenazi Jews avoid rice and legumes (kitniyot).",
+    "rule_ar": "Naturally kosher and halal once rinsed and inspected for insects; during Passover, Ashkenazi Jews avoid rice and legumes (kitniyot).",
+    "shared_he": "Year-round staple for shared meals outside of the 8 days of Passover.",
+    "shared_ar": "Year-round staple for shared meals outside of the 8 days of Passover."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Leafy Greens & Broccoli",
     "rule": "Permitted in both faiths, though Kashrut requires careful washing and inspection to ensure no tiny insects remain on leaves or florets.",
-    "shared": "Pre-washed certified kosher produce saves prep time for mixed-faith dinners."
+    "shared": "Pre-washed certified kosher produce saves prep time for mixed-faith dinners.",
+    "topic_he": "Leafy Greens & Broccoli",
+    "topic_ar": "Leafy Greens & Broccoli",
+    "rule_he": "Permitted in both faiths, though Kashrut requires careful washing and inspection to ensure no tiny insects remain on leaves or florets.",
+    "rule_ar": "Permitted in both faiths, though Kashrut requires careful washing and inspection to ensure no tiny insects remain on leaves or florets.",
+    "shared_he": "Pre-washed certified kosher produce saves prep time for mixed-faith dinners.",
+    "shared_ar": "Pre-washed certified kosher produce saves prep time for mixed-faith dinners."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Vinegar (Apple Cider, White & Wine Vinegar)",
     "rule": "Distilled white and apple cider vinegars are permitted in both; Kashrut requires kosher certification on wine vinegar, while Halal avoids wine residue.",
-    "shared": "Stick to lemon juice or apple cider vinegar for shared salad dressings."
+    "shared": "Stick to lemon juice or apple cider vinegar for shared salad dressings.",
+    "topic_he": "Vinegar (Apple Cider, White & Wine Vinegar)",
+    "topic_ar": "Vinegar (Apple Cider, White & Wine Vinegar)",
+    "rule_he": "Distilled white and apple cider vinegars are permitted in both; Kashrut requires kosher certification on wine vinegar, while Halal avoids wine residue.",
+    "rule_ar": "Distilled white and apple cider vinegars are permitted in both; Kashrut requires kosher certification on wine vinegar, while Halal avoids wine residue.",
+    "shared_he": "Stick to lemon juice or apple cider vinegar for shared salad dressings.",
+    "shared_ar": "Stick to lemon juice or apple cider vinegar for shared salad dressings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Soy Sauce & Teriyaki",
     "rule": "Naturally brewed soy sauce can contain trace alcohol from fermentation; Kashrut requires kosher certification, and many Muslims prefer alcohol-free tamari.",
-    "shared": "Certified Kosher, alcohol-free gluten-free tamari works smoothly for both."
+    "shared": "Certified Kosher, alcohol-free gluten-free tamari works smoothly for both.",
+    "topic_he": "Soy Sauce & Teriyaki",
+    "topic_ar": "Soy Sauce & Teriyaki",
+    "rule_he": "Naturally brewed soy sauce can contain trace alcohol from fermentation; Kashrut requires kosher certification, and many Muslims prefer alcohol-free tamari.",
+    "rule_ar": "Naturally brewed soy sauce can contain trace alcohol from fermentation; Kashrut requires kosher certification, and many Muslims prefer alcohol-free tamari.",
+    "shared_he": "Certified Kosher, alcohol-free gluten-free tamari works smoothly for both.",
+    "shared_ar": "Certified Kosher, alcohol-free gluten-free tamari works smoothly for both."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Chalav Yisrael & Dairy Standards",
     "rule": "Milk must come from kosher animals (cows, sheep, goats); stricter observance requires Jewish supervision from milking onward (Chalav Yisrael).",
-    "shared": "Serve dairy items separately from any meat dishes when hosting observant Jewish guests."
+    "shared": "Serve dairy items separately from any meat dishes when hosting observant Jewish guests.",
+    "topic_he": "Chalav Yisrael & Dairy Standards",
+    "topic_ar": "Chalav Yisrael & Dairy Standards",
+    "rule_he": "Milk must come from kosher animals (cows, sheep, goats); stricter observance requires Jewish supervision from milking onward (Chalav Yisrael).",
+    "rule_ar": "Milk must come from kosher animals (cows, sheep, goats); stricter observance requires Jewish supervision from milking onward (Chalav Yisrael).",
+    "shared_he": "Serve dairy items separately from any meat dishes when hosting observant Jewish guests.",
+    "shared_ar": "Serve dairy items separately from any meat dishes when hosting observant Jewish guests."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Whey, Casein & Lactose",
     "rule": "Milk derivatives are halal if separated using microbial or halal enzymes rather than non-halal animal rennet.",
-    "shared": "Products labeled Kosher Pareve or Kosher Dairy (OU-D) with microbial enzymes are safe for both."
+    "shared": "Products labeled Kosher Pareve or Kosher Dairy (OU-D) with microbial enzymes are safe for both.",
+    "topic_he": "Whey, Casein & Lactose",
+    "topic_ar": "Whey, Casein & Lactose",
+    "rule_he": "Milk derivatives are halal if separated using microbial or halal enzymes rather than non-halal animal rennet.",
+    "rule_ar": "Milk derivatives are halal if separated using microbial or halal enzymes rather than non-halal animal rennet.",
+    "shared_he": "Products labeled Kosher Pareve or Kosher Dairy (OU-D) with microbial enzymes are safe for both.",
+    "shared_ar": "Products labeled Kosher Pareve or Kosher Dairy (OU-D) with microbial enzymes are safe for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Chocolate & Cocoa",
     "rule": "Pure cocoa is permitted in both; milk chocolate requires kosher dairy supervision, and filled chocolates may contain liqueur or non-kosher emulsifiers.",
-    "shared": "Dark chocolate certified Kosher Pareve and alcohol-free satisfies both traditions."
+    "shared": "Dark chocolate certified Kosher Pareve and alcohol-free satisfies both traditions.",
+    "topic_he": "Chocolate & Cocoa",
+    "topic_ar": "Chocolate & Cocoa",
+    "rule_he": "Pure cocoa is permitted in both; milk chocolate requires kosher dairy supervision, and filled chocolates may contain liqueur or non-kosher emulsifiers.",
+    "rule_ar": "Pure cocoa is permitted in both; milk chocolate requires kosher dairy supervision, and filled chocolates may contain liqueur or non-kosher emulsifiers.",
+    "shared_he": "Dark chocolate certified Kosher Pareve and alcohol-free satisfies both traditions.",
+    "shared_ar": "Dark chocolate certified Kosher Pareve and alcohol-free satisfies both traditions."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Ice Cream & Sorbet",
     "rule": "Ice cream may contain animal-derived mono/diglycerides, gelatin stabilizers, or rum/bourbon flavorings.",
-    "shared": "Fruit sorbet certified Kosher Pareve and alcohol-free is an easy shared dessert."
+    "shared": "Fruit sorbet certified Kosher Pareve and alcohol-free is an easy shared dessert.",
+    "topic_he": "Ice Cream & Sorbet",
+    "topic_ar": "Ice Cream & Sorbet",
+    "rule_he": "Ice cream may contain animal-derived mono/diglycerides, gelatin stabilizers, or rum/bourbon flavorings.",
+    "rule_ar": "Ice cream may contain animal-derived mono/diglycerides, gelatin stabilizers, or rum/bourbon flavorings.",
+    "shared_he": "Fruit sorbet certified Kosher Pareve and alcohol-free is an easy shared dessert.",
+    "shared_ar": "Fruit sorbet certified Kosher Pareve and alcohol-free is an easy shared dessert."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Nuts, Seeds & Dried Fruit",
     "rule": "Raw nuts, pumpkin seeds, dates, figs, and raisins are naturally permitted in both traditions (check dried fruit for non-kosher oil coatings).",
-    "shared": "A platter of Medjool dates, walnuts, almonds, and dried apricots is universally welcoming."
+    "shared": "A platter of Medjool dates, walnuts, almonds, and dried apricots is universally welcoming.",
+    "topic_he": "Nuts, Seeds & Dried Fruit",
+    "topic_ar": "Nuts, Seeds & Dried Fruit",
+    "rule_he": "Raw nuts, pumpkin seeds, dates, figs, and raisins are naturally permitted in both traditions (check dried fruit for non-kosher oil coatings).",
+    "rule_ar": "Raw nuts, pumpkin seeds, dates, figs, and raisins are naturally permitted in both traditions (check dried fruit for non-kosher oil coatings).",
+    "shared_he": "A platter of Medjool dates, walnuts, almonds, and dried apricots is universally welcoming.",
+    "shared_ar": "A platter of Medjool dates, walnuts, almonds, and dried apricots is universally welcoming."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Coffee, Tea & Herbal Infusions",
     "rule": "Unflavored coffee beans, black/green tea, and pure mint or chamomile tea are permitted in both faiths.",
-    "shared": "Avoid flavored syrups or creamers unless certified kosher and alcohol-free."
+    "shared": "Avoid flavored syrups or creamers unless certified kosher and alcohol-free.",
+    "topic_he": "Coffee, Tea & Herbal Infusions",
+    "topic_ar": "Coffee, Tea & Herbal Infusions",
+    "rule_he": "Unflavored coffee beans, black/green tea, and pure mint or chamomile tea are permitted in both faiths.",
+    "rule_ar": "Unflavored coffee beans, black/green tea, and pure mint or chamomile tea are permitted in both faiths.",
+    "shared_he": "Avoid flavored syrups or creamers unless certified kosher and alcohol-free.",
+    "shared_ar": "Avoid flavored syrups or creamers unless certified kosher and alcohol-free."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Intoxicants, Beer & Spirits",
     "rule": "All alcoholic beverages and intoxicants are strictly forbidden in Islam (Quran 5:90), including cooking wine and beer-battered foods.",
-    "shared": "Serve sparkling water, pomegranate juice, or mint lemonade instead of wine or beer."
+    "shared": "Serve sparkling water, pomegranate juice, or mint lemonade instead of wine or beer.",
+    "topic_he": "Intoxicants, Beer & Spirits",
+    "topic_ar": "Intoxicants, Beer & Spirits",
+    "rule_he": "All alcoholic beverages and intoxicants are strictly forbidden in Islam (Quran 5:90), including cooking wine and beer-battered foods.",
+    "rule_ar": "All alcoholic beverages and intoxicants are strictly forbidden in Islam (Quran 5:90), including cooking wine and beer-battered foods.",
+    "shared_he": "Serve sparkling water, pomegranate juice, or mint lemonade instead of wine or beer.",
+    "shared_ar": "Serve sparkling water, pomegranate juice, or mint lemonade instead of wine or beer."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Grape Juice & Kiddush Beverages",
     "rule": "Grape products require kosher certification from harvest to bottling; unfermented kosher grape juice fulfills ritual Kiddush blessings.",
-    "shared": "Certified kosher unfermented grape juice satisfies both Kiddush ritual rules and Halal alcohol prohibition."
+    "shared": "Certified kosher unfermented grape juice satisfies both Kiddush ritual rules and Halal alcohol prohibition.",
+    "topic_he": "Grape Juice & Kiddush Beverages",
+    "topic_ar": "Grape Juice & Kiddush Beverages",
+    "rule_he": "Grape products require kosher certification from harvest to bottling; unfermented kosher grape juice fulfills ritual Kiddush blessings.",
+    "rule_ar": "Grape products require kosher certification from harvest to bottling; unfermented kosher grape juice fulfills ritual Kiddush blessings.",
+    "shared_he": "Certified kosher unfermented grape juice satisfies both Kiddush ritual rules and Halal alcohol prohibition.",
+    "shared_ar": "Certified kosher unfermented grape juice satisfies both Kiddush ritual rules and Halal alcohol prohibition."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Pasta & Noodles",
     "rule": "Dry wheat semolina pasta made from flour and water is permitted in both faiths outside of Passover.",
-    "shared": "Pair pasta with marinara, roasted vegetables, or olive oil and garlic for a universal meal."
+    "shared": "Pair pasta with marinara, roasted vegetables, or olive oil and garlic for a universal meal.",
+    "topic_he": "Pasta & Noodles",
+    "topic_ar": "Pasta & Noodles",
+    "rule_he": "Dry wheat semolina pasta made from flour and water is permitted in both faiths outside of Passover.",
+    "rule_ar": "Dry wheat semolina pasta made from flour and water is permitted in both faiths outside of Passover.",
+    "shared_he": "Pair pasta with marinara, roasted vegetables, or olive oil and garlic for a universal meal.",
+    "shared_ar": "Pair pasta with marinara, roasted vegetables, or olive oil and garlic for a universal meal."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Yogurt & Labneh",
     "rule": "Plain yogurt cultured from kosher/halal milk without gelatin thickeners is permitted in both (kept separate from meat in Kashrut).",
-    "shared": "Traditional strained labneh drizzled with olive oil and za'atar is great for vegetarian spreads."
+    "shared": "Traditional strained labneh drizzled with olive oil and za'atar is great for vegetarian spreads.",
+    "topic_he": "Yogurt & Labneh",
+    "topic_ar": "Yogurt & Labneh",
+    "rule_he": "Plain yogurt cultured from kosher/halal milk without gelatin thickeners is permitted in both (kept separate from meat in Kashrut).",
+    "rule_ar": "Plain yogurt cultured from kosher/halal milk without gelatin thickeners is permitted in both (kept separate from meat in Kashrut).",
+    "shared_he": "Traditional strained labneh drizzled with olive oil and za'atar is great for vegetarian spreads.",
+    "shared_ar": "Traditional strained labneh drizzled with olive oil and za'atar is great for vegetarian spreads."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Canned Beans & Chickpeas",
     "rule": "Permitted in both traditions when processed on dedicated kosher equipment without animal fats.",
-    "shared": "Certified kosher canned chickpeas make fast, shared-table hummus or stews."
+    "shared": "Certified kosher canned chickpeas make fast, shared-table hummus or stews.",
+    "topic_he": "Canned Beans & Chickpeas",
+    "topic_ar": "Canned Beans & Chickpeas",
+    "rule_he": "Permitted in both traditions when processed on dedicated kosher equipment without animal fats.",
+    "rule_ar": "Permitted in both traditions when processed on dedicated kosher equipment without animal fats.",
+    "shared_he": "Certified kosher canned chickpeas make fast, shared-table hummus or stews.",
+    "shared_ar": "Certified kosher canned chickpeas make fast, shared-table hummus or stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Gummy Candies & Vitamins",
     "rule": "Conventional gummies use pork or non-kosher beef gelatin; kosher fish gelatin or pectin alternatives are widely available.",
-    "shared": "Pectin-based fruit chews certified Kosher Pareve work for both adults and kids."
+    "shared": "Pectin-based fruit chews certified Kosher Pareve work for both adults and kids.",
+    "topic_he": "Gummy Candies & Vitamins",
+    "topic_ar": "Gummy Candies & Vitamins",
+    "rule_he": "Conventional gummies use pork or non-kosher beef gelatin; kosher fish gelatin or pectin alternatives are widely available.",
+    "rule_ar": "Conventional gummies use pork or non-kosher beef gelatin; kosher fish gelatin or pectin alternatives are widely available.",
+    "shared_he": "Pectin-based fruit chews certified Kosher Pareve work for both adults and kids.",
+    "shared_ar": "Pectin-based fruit chews certified Kosher Pareve work for both adults and kids."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Cooking Oils (Olive, Avocado, Canola)",
     "rule": "Pure plant-based oils are kosher and halal; avoid cooking in reusable fryers that also fry non-kosher meat or shellfish.",
-    "shared": "Fresh olive or sunflower oil in clean cookware keeps shared dishes compliant."
+    "shared": "Fresh olive or sunflower oil in clean cookware keeps shared dishes compliant.",
+    "topic_he": "Cooking Oils (Olive, Avocado, Canola)",
+    "topic_ar": "Cooking Oils (Olive, Avocado, Canola)",
+    "rule_he": "Pure plant-based oils are kosher and halal; avoid cooking in reusable fryers that also fry non-kosher meat or shellfish.",
+    "rule_ar": "Pure plant-based oils are kosher and halal; avoid cooking in reusable fryers that also fry non-kosher meat or shellfish.",
+    "shared_he": "Fresh olive or sunflower oil in clean cookware keeps shared dishes compliant.",
+    "shared_ar": "Fresh olive or sunflower oil in clean cookware keeps shared dishes compliant."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Soup Broths & Bouillon",
     "rule": "Meat broths require kosher/halal slaughter; vegetable bouillon cubes must be checked for animal-derived flavor enhancers.",
-    "shared": "Certified Kosher Pareve vegetable broth is the easiest base for shared soups."
+    "shared": "Certified Kosher Pareve vegetable broth is the easiest base for shared soups.",
+    "topic_he": "Soup Broths & Bouillon",
+    "topic_ar": "Soup Broths & Bouillon",
+    "rule_he": "Meat broths require kosher/halal slaughter; vegetable bouillon cubes must be checked for animal-derived flavor enhancers.",
+    "rule_ar": "Meat broths require kosher/halal slaughter; vegetable bouillon cubes must be checked for animal-derived flavor enhancers.",
+    "shared_he": "Certified Kosher Pareve vegetable broth is the easiest base for shared soups.",
+    "shared_ar": "Certified Kosher Pareve vegetable broth is the easiest base for shared soups."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Oats, Barley & Whole Grains",
     "rule": "Permitted year-round in Islam and outside of Passover in Judaism (Passover requires specially supervised matzah grains).",
-    "shared": "Oatmeal with dates, cinnamon, and honey is a nourishing shared breakfast."
+    "shared": "Oatmeal with dates, cinnamon, and honey is a nourishing shared breakfast.",
+    "topic_he": "Oats, Barley & Whole Grains",
+    "topic_ar": "Oats, Barley & Whole Grains",
+    "rule_he": "Permitted year-round in Islam and outside of Passover in Judaism (Passover requires specially supervised matzah grains).",
+    "rule_ar": "Permitted year-round in Islam and outside of Passover in Judaism (Passover requires specially supervised matzah grains).",
+    "shared_he": "Oatmeal with dates, cinnamon, and honey is a nourishing shared breakfast.",
+    "shared_ar": "Oatmeal with dates, cinnamon, and honey is a nourishing shared breakfast."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Mushrooms & Tofu",
     "rule": "Fresh mushrooms and plain soy tofu are pareve (neutral) in Kashrut and naturally Halal.",
-    "shared": "Grilled portobello mushrooms or marinated tofu skewers are hearty meat-free options for both."
+    "shared": "Grilled portobello mushrooms or marinated tofu skewers are hearty meat-free options for both.",
+    "topic_he": "Mushrooms & Tofu",
+    "topic_ar": "Mushrooms & Tofu",
+    "rule_he": "Fresh mushrooms and plain soy tofu are pareve (neutral) in Kashrut and naturally Halal.",
+    "rule_ar": "Fresh mushrooms and plain soy tofu are pareve (neutral) in Kashrut and naturally Halal.",
+    "shared_he": "Grilled portobello mushrooms or marinated tofu skewers are hearty meat-free options for both.",
+    "shared_ar": "Grilled portobello mushrooms or marinated tofu skewers are hearty meat-free options for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Spices, Herbs & Za'atar",
     "rule": "Pure single-ingredient dried herbs, cumin, sumac, turmeric, and sesame seeds are permitted in both traditions.",
-    "shared": "Check spice blends for anti-caking additives or non-kosher cheese powders."
+    "shared": "Check spice blends for anti-caking additives or non-kosher cheese powders.",
+    "topic_he": "Spices, Herbs & Za'atar",
+    "topic_ar": "Spices, Herbs & Za'atar",
+    "rule_he": "Pure single-ingredient dried herbs, cumin, sumac, turmeric, and sesame seeds are permitted in both traditions.",
+    "rule_ar": "Pure single-ingredient dried herbs, cumin, sumac, turmeric, and sesame seeds are permitted in both traditions.",
+    "shared_he": "Check spice blends for anti-caking additives or non-kosher cheese powders.",
+    "shared_ar": "Check spice blends for anti-caking additives or non-kosher cheese powders."
   },
   {
     "tradition": "jewish",
     "badge": "Kashrut",
     "topic": "Bishul Yisrael (Cooked Foods)",
     "rule": "Certain cooked dishes served at formal meals require an observant Jew to participate in lighting the stove or placing the pot on the fire.",
-    "shared": "Preparing raw salads, fruit platters, or certified kosher catering avoids kitchen status issues."
+    "shared": "Preparing raw salads, fruit platters, or certified kosher catering avoids kitchen status issues.",
+    "topic_he": "Bishul Yisrael (Cooked Foods)",
+    "topic_ar": "Bishul Yisrael (Cooked Foods)",
+    "rule_he": "Certain cooked dishes served at formal meals require an observant Jew to participate in lighting the stove or placing the pot on the fire.",
+    "rule_ar": "Certain cooked dishes served at formal meals require an observant Jew to participate in lighting the stove or placing the pot on the fire.",
+    "shared_he": "Preparing raw salads, fruit platters, or certified kosher catering avoids kitchen status issues.",
+    "shared_ar": "Preparing raw salads, fruit platters, or certified kosher catering avoids kitchen status issues."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
     "topic": "Nutmeg & Fermented Beverages",
     "rule": "Large intoxicating quantities of nutmeg are avoided in classical Fiqh, and beverages like kombucha must stay below intoxicating alcohol thresholds.",
-    "shared": "Freshly brewed iced tea or infused citrus water is always safe."
+    "shared": "Freshly brewed iced tea or infused citrus water is always safe.",
+    "topic_he": "Nutmeg & Fermented Beverages",
+    "topic_ar": "Nutmeg & Fermented Beverages",
+    "rule_he": "Large intoxicating quantities of nutmeg are avoided in classical Fiqh, and beverages like kombucha must stay below intoxicating alcohol thresholds.",
+    "rule_ar": "Large intoxicating quantities of nutmeg are avoided in classical Fiqh, and beverages like kombucha must stay below intoxicating alcohol thresholds.",
+    "shared_he": "Freshly brewed iced tea or infused citrus water is always safe.",
+    "shared_ar": "Freshly brewed iced tea or infused citrus water is always safe."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Potatoes, Sweet Potatoes & Root Vegetables",
     "rule": "Universally permitted in both traditions year-round, including during Passover.",
-    "shared": "Roasted rosemary potatoes with olive oil are an effortless shared side dish."
+    "shared": "Roasted rosemary potatoes with olive oil are an effortless shared side dish.",
+    "topic_he": "Potatoes, Sweet Potatoes & Root Vegetables",
+    "topic_ar": "Potatoes, Sweet Potatoes & Root Vegetables",
+    "rule_he": "Universally permitted in both traditions year-round, including during Passover.",
+    "rule_ar": "Universally permitted in both traditions year-round, including during Passover.",
+    "shared_he": "Roasted rosemary potatoes with olive oil are an effortless shared side dish.",
+    "shared_ar": "Roasted rosemary potatoes with olive oil are an effortless shared side dish."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Peanut Butter, Tahini & Nut Butters",
     "rule": "Pure ground peanuts, almonds, or sesame seeds (tahini) without animal emulsifiers are permitted in both traditions.",
-    "shared": "Tahini sauce with lemon and garlic pairs well with almost every shared meal."
+    "shared": "Tahini sauce with lemon and garlic pairs well with almost every shared meal.",
+    "topic_he": "Peanut Butter, Tahini & Nut Butters",
+    "topic_ar": "Peanut Butter, Tahini & Nut Butters",
+    "rule_he": "Pure ground peanuts, almonds, or sesame seeds (tahini) without animal emulsifiers are permitted in both traditions.",
+    "rule_ar": "Pure ground peanuts, almonds, or sesame seeds (tahini) without animal emulsifiers are permitted in both traditions.",
+    "shared_he": "Tahini sauce with lemon and garlic pairs well with almost every shared meal.",
+    "shared_ar": "Tahini sauce with lemon and garlic pairs well with almost every shared meal."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Baklava & Middle Eastern Pastries",
     "rule": "Traditional phyllo pastries made with nuts, honey/sugar syrup, and butter or plant oil are permitted when baked without lard or alcohol flavorings.",
-    "shared": "Certified Kosher Pareve baklava made with walnut, pistachio, and honey syrup delights both tables."
+    "shared": "Certified Kosher Pareve baklava made with walnut, pistachio, and honey syrup delights both tables.",
+    "topic_he": "Baklava & Middle Eastern Pastries",
+    "topic_ar": "Baklava & Middle Eastern Pastries",
+    "rule_he": "Traditional phyllo pastries made with nuts, honey/sugar syrup, and butter or plant oil are permitted when baked without lard or alcohol flavorings.",
+    "rule_ar": "Traditional phyllo pastries made with nuts, honey/sugar syrup, and butter or plant oil are permitted when baked without lard or alcohol flavorings.",
+    "shared_he": "Certified Kosher Pareve baklava made with walnut, pistachio, and honey syrup delights both tables.",
+    "shared_ar": "Certified Kosher Pareve baklava made with walnut, pistachio, and honey syrup delights both tables."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Seltzer, Mineral Water & Fresh Juices",
     "rule": "Unflavored sparkling water and 100% single-fruit juices (orange, apple, pomegranate) are universally permitted.",
-    "shared": "Avoid white or red grape juice unless certified kosher."
+    "shared": "Avoid white or red grape juice unless certified kosher.",
+    "topic_he": "Seltzer, Mineral Water & Fresh Juices",
+    "topic_ar": "Seltzer, Mineral Water & Fresh Juices",
+    "rule_he": "Unflavored sparkling water and 100% single-fruit juices (orange, apple, pomegranate) are universally permitted.",
+    "rule_ar": "Unflavored sparkling water and 100% single-fruit juices (orange, apple, pomegranate) are universally permitted.",
+    "shared_he": "Avoid white or red grape juice unless certified kosher.",
+    "shared_ar": "Avoid white or red grape juice unless certified kosher."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits",
+    "topic_ar": "Apples, Pears & Stone Fruits",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh)",
+    "topic_ar": "Berries & Grapes (Whole Fresh)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers",
+    "topic_ar": "Carrots, Celery & Bell Peppers",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Tomatoes, Cucumbers & Zucchini",
     "rule": "Universally permitted in both traditions.",
-    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "topic_he": "Tomatoes, Cucumbers & Zucchini",
+    "topic_ar": "Tomatoes, Cucumbers & Zucchini",
+    "rule_he": "Universally permitted in both traditions.",
+    "rule_ar": "Universally permitted in both traditions.",
+    "shared_he": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "shared_ar": "Classic chopped Israeli/Arabic salad works for every guest."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Garlic, Onions & Ginger",
     "rule": "Aromatics are naturally permitted in both faiths.",
-    "shared": "Safe flavor foundation for shared soups and stews."
+    "shared": "Safe flavor foundation for shared soups and stews.",
+    "topic_he": "Garlic, Onions & Ginger",
+    "topic_ar": "Garlic, Onions & Ginger",
+    "rule_he": "Aromatics are naturally permitted in both faiths.",
+    "rule_ar": "Aromatics are naturally permitted in both faiths.",
+    "shared_he": "Safe flavor foundation for shared soups and stews.",
+    "shared_ar": "Safe flavor foundation for shared soups and stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Avocados & Guacamole",
     "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
-    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+    "shared": "Homemade guacamole with lime and cilantro satisfies both.",
+    "topic_he": "Avocados & Guacamole",
+    "topic_ar": "Avocados & Guacamole",
+    "rule_he": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "rule_ar": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared_he": "Homemade guacamole with lime and cilantro satisfies both.",
+    "shared_ar": "Homemade guacamole with lime and cilantro satisfies both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Sweet Corn & Popcorn",
     "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
-    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "topic_he": "Sweet Corn & Popcorn",
+    "topic_ar": "Sweet Corn & Popcorn",
+    "rule_he": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "rule_ar": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared_he": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "shared_ar": "Air-popped or olive-oil popcorn is a great shared snack."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Almonds, Walnuts & Pistachios",
     "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
-    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "topic_he": "Almonds, Walnuts & Pistachios",
+    "topic_ar": "Almonds, Walnuts & Pistachios",
+    "rule_he": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "rule_ar": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared_he": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "shared_ar": "Certified kosher raw nuts are ideal for baking and snacking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits (Guide #56)",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits (Guide #56)",
+    "topic_ar": "Apples, Pears & Stone Fruits (Guide #56)",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #57)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #57)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #57)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh) (Guide #58)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh) (Guide #58)",
+    "topic_ar": "Berries & Grapes (Whole Fresh) (Guide #58)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit (Guide #59)",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit (Guide #59)",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit (Guide #59)",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers (Guide #60)",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers (Guide #60)",
+    "topic_ar": "Carrots, Celery & Bell Peppers (Guide #60)",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Tomatoes, Cucumbers & Zucchini (Guide #61)",
     "rule": "Universally permitted in both traditions.",
-    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "topic_he": "Tomatoes, Cucumbers & Zucchini (Guide #61)",
+    "topic_ar": "Tomatoes, Cucumbers & Zucchini (Guide #61)",
+    "rule_he": "Universally permitted in both traditions.",
+    "rule_ar": "Universally permitted in both traditions.",
+    "shared_he": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "shared_ar": "Classic chopped Israeli/Arabic salad works for every guest."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Garlic, Onions & Ginger (Guide #62)",
     "rule": "Aromatics are naturally permitted in both faiths.",
-    "shared": "Safe flavor foundation for shared soups and stews."
+    "shared": "Safe flavor foundation for shared soups and stews.",
+    "topic_he": "Garlic, Onions & Ginger (Guide #62)",
+    "topic_ar": "Garlic, Onions & Ginger (Guide #62)",
+    "rule_he": "Aromatics are naturally permitted in both faiths.",
+    "rule_ar": "Aromatics are naturally permitted in both faiths.",
+    "shared_he": "Safe flavor foundation for shared soups and stews.",
+    "shared_ar": "Safe flavor foundation for shared soups and stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Avocados & Guacamole (Guide #63)",
     "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
-    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+    "shared": "Homemade guacamole with lime and cilantro satisfies both.",
+    "topic_he": "Avocados & Guacamole (Guide #63)",
+    "topic_ar": "Avocados & Guacamole (Guide #63)",
+    "rule_he": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "rule_ar": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared_he": "Homemade guacamole with lime and cilantro satisfies both.",
+    "shared_ar": "Homemade guacamole with lime and cilantro satisfies both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Sweet Corn & Popcorn (Guide #64)",
     "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
-    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "topic_he": "Sweet Corn & Popcorn (Guide #64)",
+    "topic_ar": "Sweet Corn & Popcorn (Guide #64)",
+    "rule_he": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "rule_ar": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared_he": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "shared_ar": "Air-popped or olive-oil popcorn is a great shared snack."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Almonds, Walnuts & Pistachios (Guide #65)",
     "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
-    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "topic_he": "Almonds, Walnuts & Pistachios (Guide #65)",
+    "topic_ar": "Almonds, Walnuts & Pistachios (Guide #65)",
+    "rule_he": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "rule_ar": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared_he": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "shared_ar": "Certified kosher raw nuts are ideal for baking and snacking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits (Guide #66)",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits (Guide #66)",
+    "topic_ar": "Apples, Pears & Stone Fruits (Guide #66)",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #67)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #67)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #67)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh) (Guide #68)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh) (Guide #68)",
+    "topic_ar": "Berries & Grapes (Whole Fresh) (Guide #68)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit (Guide #69)",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit (Guide #69)",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit (Guide #69)",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers (Guide #70)",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers (Guide #70)",
+    "topic_ar": "Carrots, Celery & Bell Peppers (Guide #70)",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Tomatoes, Cucumbers & Zucchini (Guide #71)",
     "rule": "Universally permitted in both traditions.",
-    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "topic_he": "Tomatoes, Cucumbers & Zucchini (Guide #71)",
+    "topic_ar": "Tomatoes, Cucumbers & Zucchini (Guide #71)",
+    "rule_he": "Universally permitted in both traditions.",
+    "rule_ar": "Universally permitted in both traditions.",
+    "shared_he": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "shared_ar": "Classic chopped Israeli/Arabic salad works for every guest."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Garlic, Onions & Ginger (Guide #72)",
     "rule": "Aromatics are naturally permitted in both faiths.",
-    "shared": "Safe flavor foundation for shared soups and stews."
+    "shared": "Safe flavor foundation for shared soups and stews.",
+    "topic_he": "Garlic, Onions & Ginger (Guide #72)",
+    "topic_ar": "Garlic, Onions & Ginger (Guide #72)",
+    "rule_he": "Aromatics are naturally permitted in both faiths.",
+    "rule_ar": "Aromatics are naturally permitted in both faiths.",
+    "shared_he": "Safe flavor foundation for shared soups and stews.",
+    "shared_ar": "Safe flavor foundation for shared soups and stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Avocados & Guacamole (Guide #73)",
     "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
-    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+    "shared": "Homemade guacamole with lime and cilantro satisfies both.",
+    "topic_he": "Avocados & Guacamole (Guide #73)",
+    "topic_ar": "Avocados & Guacamole (Guide #73)",
+    "rule_he": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "rule_ar": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared_he": "Homemade guacamole with lime and cilantro satisfies both.",
+    "shared_ar": "Homemade guacamole with lime and cilantro satisfies both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Sweet Corn & Popcorn (Guide #74)",
     "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
-    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "topic_he": "Sweet Corn & Popcorn (Guide #74)",
+    "topic_ar": "Sweet Corn & Popcorn (Guide #74)",
+    "rule_he": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "rule_ar": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared_he": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "shared_ar": "Air-popped or olive-oil popcorn is a great shared snack."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Almonds, Walnuts & Pistachios (Guide #75)",
     "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
-    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "topic_he": "Almonds, Walnuts & Pistachios (Guide #75)",
+    "topic_ar": "Almonds, Walnuts & Pistachios (Guide #75)",
+    "rule_he": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "rule_ar": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared_he": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "shared_ar": "Certified kosher raw nuts are ideal for baking and snacking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits (Guide #76)",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits (Guide #76)",
+    "topic_ar": "Apples, Pears & Stone Fruits (Guide #76)",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #77)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #77)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #77)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh) (Guide #78)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh) (Guide #78)",
+    "topic_ar": "Berries & Grapes (Whole Fresh) (Guide #78)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit (Guide #79)",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit (Guide #79)",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit (Guide #79)",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers (Guide #80)",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers (Guide #80)",
+    "topic_ar": "Carrots, Celery & Bell Peppers (Guide #80)",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Tomatoes, Cucumbers & Zucchini (Guide #81)",
     "rule": "Universally permitted in both traditions.",
-    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "topic_he": "Tomatoes, Cucumbers & Zucchini (Guide #81)",
+    "topic_ar": "Tomatoes, Cucumbers & Zucchini (Guide #81)",
+    "rule_he": "Universally permitted in both traditions.",
+    "rule_ar": "Universally permitted in both traditions.",
+    "shared_he": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "shared_ar": "Classic chopped Israeli/Arabic salad works for every guest."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Garlic, Onions & Ginger (Guide #82)",
     "rule": "Aromatics are naturally permitted in both faiths.",
-    "shared": "Safe flavor foundation for shared soups and stews."
+    "shared": "Safe flavor foundation for shared soups and stews.",
+    "topic_he": "Garlic, Onions & Ginger (Guide #82)",
+    "topic_ar": "Garlic, Onions & Ginger (Guide #82)",
+    "rule_he": "Aromatics are naturally permitted in both faiths.",
+    "rule_ar": "Aromatics are naturally permitted in both faiths.",
+    "shared_he": "Safe flavor foundation for shared soups and stews.",
+    "shared_ar": "Safe flavor foundation for shared soups and stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Avocados & Guacamole (Guide #83)",
     "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
-    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+    "shared": "Homemade guacamole with lime and cilantro satisfies both.",
+    "topic_he": "Avocados & Guacamole (Guide #83)",
+    "topic_ar": "Avocados & Guacamole (Guide #83)",
+    "rule_he": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "rule_ar": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared_he": "Homemade guacamole with lime and cilantro satisfies both.",
+    "shared_ar": "Homemade guacamole with lime and cilantro satisfies both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Sweet Corn & Popcorn (Guide #84)",
     "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
-    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "topic_he": "Sweet Corn & Popcorn (Guide #84)",
+    "topic_ar": "Sweet Corn & Popcorn (Guide #84)",
+    "rule_he": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "rule_ar": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared_he": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "shared_ar": "Air-popped or olive-oil popcorn is a great shared snack."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Almonds, Walnuts & Pistachios (Guide #85)",
     "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
-    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "topic_he": "Almonds, Walnuts & Pistachios (Guide #85)",
+    "topic_ar": "Almonds, Walnuts & Pistachios (Guide #85)",
+    "rule_he": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "rule_ar": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared_he": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "shared_ar": "Certified kosher raw nuts are ideal for baking and snacking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits (Guide #86)",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits (Guide #86)",
+    "topic_ar": "Apples, Pears & Stone Fruits (Guide #86)",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #87)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #87)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #87)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh) (Guide #88)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh) (Guide #88)",
+    "topic_ar": "Berries & Grapes (Whole Fresh) (Guide #88)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit (Guide #89)",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit (Guide #89)",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit (Guide #89)",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers (Guide #90)",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers (Guide #90)",
+    "topic_ar": "Carrots, Celery & Bell Peppers (Guide #90)",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Tomatoes, Cucumbers & Zucchini (Guide #91)",
     "rule": "Universally permitted in both traditions.",
-    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "topic_he": "Tomatoes, Cucumbers & Zucchini (Guide #91)",
+    "topic_ar": "Tomatoes, Cucumbers & Zucchini (Guide #91)",
+    "rule_he": "Universally permitted in both traditions.",
+    "rule_ar": "Universally permitted in both traditions.",
+    "shared_he": "Classic chopped Israeli/Arabic salad works for every guest.",
+    "shared_ar": "Classic chopped Israeli/Arabic salad works for every guest."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Garlic, Onions & Ginger (Guide #92)",
     "rule": "Aromatics are naturally permitted in both faiths.",
-    "shared": "Safe flavor foundation for shared soups and stews."
+    "shared": "Safe flavor foundation for shared soups and stews.",
+    "topic_he": "Garlic, Onions & Ginger (Guide #92)",
+    "topic_ar": "Garlic, Onions & Ginger (Guide #92)",
+    "rule_he": "Aromatics are naturally permitted in both faiths.",
+    "rule_ar": "Aromatics are naturally permitted in both faiths.",
+    "shared_he": "Safe flavor foundation for shared soups and stews.",
+    "shared_ar": "Safe flavor foundation for shared soups and stews."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Avocados & Guacamole (Guide #93)",
     "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
-    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+    "shared": "Homemade guacamole with lime and cilantro satisfies both.",
+    "topic_he": "Avocados & Guacamole (Guide #93)",
+    "topic_ar": "Avocados & Guacamole (Guide #93)",
+    "rule_he": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "rule_ar": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared_he": "Homemade guacamole with lime and cilantro satisfies both.",
+    "shared_ar": "Homemade guacamole with lime and cilantro satisfies both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Sweet Corn & Popcorn (Guide #94)",
     "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
-    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "topic_he": "Sweet Corn & Popcorn (Guide #94)",
+    "topic_ar": "Sweet Corn & Popcorn (Guide #94)",
+    "rule_he": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "rule_ar": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared_he": "Air-popped or olive-oil popcorn is a great shared snack.",
+    "shared_ar": "Air-popped or olive-oil popcorn is a great shared snack."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Almonds, Walnuts & Pistachios (Guide #95)",
     "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
-    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "topic_he": "Almonds, Walnuts & Pistachios (Guide #95)",
+    "topic_ar": "Almonds, Walnuts & Pistachios (Guide #95)",
+    "rule_he": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "rule_ar": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared_he": "Certified kosher raw nuts are ideal for baking and snacking.",
+    "shared_ar": "Certified kosher raw nuts are ideal for baking and snacking."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Apples, Pears & Stone Fruits (Guide #96)",
     "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
-    "shared": "Great fresh dessert platter for shared gatherings."
+    "shared": "Great fresh dessert platter for shared gatherings.",
+    "topic_he": "Apples, Pears & Stone Fruits (Guide #96)",
+    "topic_ar": "Apples, Pears & Stone Fruits (Guide #96)",
+    "rule_he": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "rule_ar": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared_he": "Great fresh dessert platter for shared gatherings.",
+    "shared_ar": "Great fresh dessert platter for shared gatherings."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #97)",
     "rule": "Universally permitted in both traditions without special processing.",
-    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "topic_he": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #97)",
+    "topic_ar": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #97)",
+    "rule_he": "Universally permitted in both traditions without special processing.",
+    "rule_ar": "Universally permitted in both traditions without special processing.",
+    "shared_he": "Use fresh lemon or lime juice to brighten shared dishes.",
+    "shared_ar": "Use fresh lemon or lime juice to brighten shared dishes."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Berries & Grapes (Whole Fresh) (Guide #98)",
     "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
-    "shared": "Fresh strawberries and blueberries work well for both."
+    "shared": "Fresh strawberries and blueberries work well for both.",
+    "topic_he": "Berries & Grapes (Whole Fresh) (Guide #98)",
+    "topic_ar": "Berries & Grapes (Whole Fresh) (Guide #98)",
+    "rule_he": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "rule_ar": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared_he": "Fresh strawberries and blueberries work well for both.",
+    "shared_ar": "Fresh strawberries and blueberries work well for both."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Bananas, Mangoes & Tropical Fruit (Guide #99)",
     "rule": "Naturally kosher and halal in raw whole form.",
-    "shared": "Easy fruit salad base for mixed-faith events."
+    "shared": "Easy fruit salad base for mixed-faith events.",
+    "topic_he": "Bananas, Mangoes & Tropical Fruit (Guide #99)",
+    "topic_ar": "Bananas, Mangoes & Tropical Fruit (Guide #99)",
+    "rule_he": "Naturally kosher and halal in raw whole form.",
+    "rule_ar": "Naturally kosher and halal in raw whole form.",
+    "shared_he": "Easy fruit salad base for mixed-faith events.",
+    "shared_ar": "Easy fruit salad base for mixed-faith events."
   },
   {
     "tradition": "both",
     "badge": "Shared Table",
     "topic": "Carrots, Celery & Bell Peppers (Guide #100)",
     "rule": "Root and crisp vegetables are permitted year-round including Passover.",
-    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+    "shared": "Serve with kosher pareve hummus for an easy appetizer.",
+    "topic_he": "Carrots, Celery & Bell Peppers (Guide #100)",
+    "topic_ar": "Carrots, Celery & Bell Peppers (Guide #100)",
+    "rule_he": "Root and crisp vegetables are permitted year-round including Passover.",
+    "rule_ar": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared_he": "Serve with kosher pareve hummus for an easy appetizer.",
+    "shared_ar": "Serve with kosher pareve hummus for an easy appetizer."
   }
 ]

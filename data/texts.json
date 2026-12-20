@@ -4,83 +4,131 @@
     "source": "Torah • Deuteronomy 6:4",
     "script": "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד",
     "text": "Hear, O Israel: The Lord is our God, the Lord is One.",
-    "law": "Core declaration of strict monotheism recited morning and evening."
+    "law": "Core declaration of strict monotheism recited morning and evening.",
+    "text_he": "Hear, O Israel: The Lord is our God, the Lord is One.",
+    "text_ar": "Hear, O Israel: The Lord is our God, the Lord is One.",
+    "law_he": "Core declaration of strict monotheism recited morning and evening.",
+    "law_ar": "Core declaration of strict monotheism recited morning and evening."
   },
   {
     "tradition": "islam",
     "source": "Quran • Surah Al-Ikhlas 112:1",
     "script": "قُلْ هُوَ اللَّهُ أَحَدٌ",
     "text": "Say, \"He is Allah, [who is] One.\"",
-    "law": "Foundational chapter defining pure monotheism (Tawhid)."
+    "law": "Foundational chapter defining pure monotheism (Tawhid).",
+    "text_he": "Say, \"He is Allah, [who is] One.\"",
+    "text_ar": "Say, \"He is Allah, [who is] One.\"",
+    "law_he": "Foundational chapter defining pure monotheism (Tawhid).",
+    "law_ar": "Foundational chapter defining pure monotheism (Tawhid)."
   },
   {
     "tradition": "jewish",
     "source": "Talmud • Shabbat 31a",
     "script": "דַּעֲלָךְ סְנֵי לְחַבְרָךְ לָא תַּעֲבֵיד",
     "text": "What is hateful to you, do not do to your fellow.",
-    "law": "Hillel’s foundational ethical principle summarizing interpersonal Torah law."
+    "law": "Hillel’s foundational ethical principle summarizing interpersonal Torah law.",
+    "text_he": "What is hateful to you, do not do to your fellow.",
+    "text_ar": "What is hateful to you, do not do to your fellow.",
+    "law_he": "Hillel’s foundational ethical principle summarizing interpersonal Torah law.",
+    "law_ar": "Hillel’s foundational ethical principle summarizing interpersonal Torah law."
   },
   {
     "tradition": "islam",
     "source": "Hadith • Sahih al-Bukhari 13",
     "script": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
     "text": "None of you truly believes until he loves for his brother what he loves for himself.",
-    "law": "Core principle of Islamic social ethics and neighborly duty."
+    "law": "Core principle of Islamic social ethics and neighborly duty.",
+    "text_he": "None of you truly believes until he loves for his brother what he loves for himself.",
+    "text_ar": "None of you truly believes until he loves for his brother what he loves for himself.",
+    "law_he": "Core principle of Islamic social ethics and neighborly duty.",
+    "law_ar": "Core principle of Islamic social ethics and neighborly duty."
   },
   {
     "tradition": "jewish",
     "source": "Leviticus 19:18",
     "script": "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ",
     "text": "You shall love your neighbor as yourself.",
-    "law": "Foundational commandment governing charity, hospitality, and community care."
+    "law": "Foundational commandment governing charity, hospitality, and community care.",
+    "text_he": "You shall love your neighbor as yourself.",
+    "text_ar": "You shall love your neighbor as yourself.",
+    "law_he": "Foundational commandment governing charity, hospitality, and community care.",
+    "law_ar": "Foundational commandment governing charity, hospitality, and community care."
   },
   {
     "tradition": "islam",
     "source": "Quran • Surah Al-Ma'idah 5:32",
     "script": "وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
     "text": "And whoever saves one life—it is as if he had saved mankind entirely.",
-    "law": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5)."
+    "law": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5).",
+    "text_he": "And whoever saves one life—it is as if he had saved mankind entirely.",
+    "text_ar": "And whoever saves one life—it is as if he had saved mankind entirely.",
+    "law_he": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5).",
+    "law_ar": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5)."
   },
   {
     "tradition": "jewish",
     "source": "Pirkei Avot 1:14",
     "script": "אִם אֵין אֲנִי לִי מִי לִי וּכְשֶׁאֲנִי לְעַצְמִי מָה אֲנִי",
     "text": "If I am not for myself, who will be for me? And when I am only for myself, what am I?",
-    "law": "Teaches balance between personal responsibility and service to others."
+    "law": "Teaches balance between personal responsibility and service to others.",
+    "text_he": "If I am not for myself, who will be for me? And when I am only for myself, what am I?",
+    "text_ar": "If I am not for myself, who will be for me? And when I am only for myself, what am I?",
+    "law_he": "Teaches balance between personal responsibility and service to others.",
+    "law_ar": "Teaches balance between personal responsibility and service to others."
   },
   {
     "tradition": "islam",
     "source": "Quran • Surah Al-Hujurat 49:13",
     "script": "وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا",
     "text": "And We made you peoples and tribes that you may know one another.",
-    "law": "Establishes human diversity as an invitation to mutual understanding and respect."
+    "law": "Establishes human diversity as an invitation to mutual understanding and respect.",
+    "text_he": "And We made you peoples and tribes that you may know one another.",
+    "text_ar": "And We made you peoples and tribes that you may know one another.",
+    "law_he": "Establishes human diversity as an invitation to mutual understanding and respect.",
+    "law_ar": "Establishes human diversity as an invitation to mutual understanding and respect."
   },
   {
     "tradition": "jewish",
     "source": "Deuteronomy 16:20",
     "script": "צֶדֶק צֶדֶק תִּרְדֹּף",
     "text": "Justice, justice shall you pursue.",
-    "law": "Mandates impartial courts, honest weights, and fair treatment for every person."
+    "law": "Mandates impartial courts, honest weights, and fair treatment for every person.",
+    "text_he": "Justice, justice shall you pursue.",
+    "text_ar": "Justice, justice shall you pursue.",
+    "law_he": "Mandates impartial courts, honest weights, and fair treatment for every person.",
+    "law_ar": "Mandates impartial courts, honest weights, and fair treatment for every person."
   },
   {
     "tradition": "islam",
     "source": "Quran • Surah An-Nisa 4:135",
     "script": "كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ",
     "text": "Stand out firmly for justice, as witnesses to Allah, even if it be against yourselves.",
-    "law": "Requires strict impartiality and truthfulness in testimony and legal dealings."
+    "law": "Requires strict impartiality and truthfulness in testimony and legal dealings.",
+    "text_he": "Stand out firmly for justice, as witnesses to Allah, even if it be against yourselves.",
+    "text_ar": "Stand out firmly for justice, as witnesses to Allah, even if it be against yourselves.",
+    "law_he": "Requires strict impartiality and truthfulness in testimony and legal dealings.",
+    "law_ar": "Requires strict impartiality and truthfulness in testimony and legal dealings."
   },
   {
     "tradition": "jewish",
     "source": "Proverbs 3:17",
     "script": "דְּרָכֶיהָ דַרְכֵי נֹעַם וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם",
     "text": "Her ways are ways of pleasantness, and all her paths are peace.",
-    "law": "Used by sages to ensure legal rulings foster harmony and human dignity."
+    "law": "Used by sages to ensure legal rulings foster harmony and human dignity.",
+    "text_he": "Her ways are ways of pleasantness, and all her paths are peace.",
+    "text_ar": "Her ways are ways of pleasantness, and all her paths are peace.",
+    "law_he": "Used by sages to ensure legal rulings foster harmony and human dignity.",
+    "law_ar": "Used by sages to ensure legal rulings foster harmony and human dignity."
   },
   {
     "tradition": "islam",
     "source": "Quran • Surah Al-Baqarah 2:261",
     "script": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ",
     "text": "The example of those who spend their wealth in the way of Allah is like a seed that grows seven spikes.",
-    "law": "Encourages voluntary charity (Sadaqah) alongside obligatory Zakat."
+    "law": "Encourages voluntary charity (Sadaqah) alongside obligatory Zakat.",
+    "text_he": "The example of those who spend their wealth in the way of Allah is like a seed that grows seven spikes.",
+    "text_ar": "The example of those who spend their wealth in the way of Allah is like a seed that grows seven spikes.",
+    "law_he": "Encourages voluntary charity (Sadaqah) alongside obligatory Zakat.",
+    "law_ar": "Encourages voluntary charity (Sadaqah) alongside obligatory Zakat."
   }
 ]
