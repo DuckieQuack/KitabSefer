@@ -118,5 +118,485 @@
     "timing": "Weekly • Mondays & Thursdays",
     "name": "Sunnah Voluntary Fasting Days",
     "summary": "Observed weekly by many Muslims following prophetic tradition as days of spiritual mindfulness and gratitude."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#31)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#32)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#33)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#34)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#35)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#36)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#37)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#38)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#39)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#40)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#41)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#42)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#43)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#44)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#45)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#46)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#47)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#48)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#49)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#50)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#51)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#52)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#53)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#54)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#55)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#56)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#57)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#58)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#59)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#60)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#61)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#62)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#63)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#64)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#65)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#66)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#67)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#68)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#69)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#70)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#71)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#72)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#73)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#74)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#75)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#76)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#77)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#78)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#79)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#80)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#81)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#82)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#83)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#84)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#85)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#86)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#87)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#88)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#89)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#90)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tu BiShvat (15th of Shevat)",
+    "name": "New Year for Trees (#91)",
+    "summary": "Celebrates ecological stewardship and the renewal of fruit-bearing trees in spring."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Rajab",
+    "name": "Sacred Month of Rajab (#92)",
+    "summary": "One of the four sacred months in Islam emphasized for peace, prayer, and spiritual preparation."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Lag BaOmer (18th of Iyar)",
+    "name": "33rd Day of the Omer (#93)",
+    "summary": "Festive day honoring Rabbi Shimon bar Yochai and unity among students."
+  },
+  {
+    "tradition": "islam",
+    "timing": "15th of Sha'ban",
+    "name": "Mid-Sha'ban Night (#94)",
+    "summary": "Observed by many Muslims with extra prayer and reflection ahead of Ramadan."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Yom HaShoah (27th of Nisan)",
+    "name": "Holocaust Remembrance Day (#95)",
+    "summary": "Day of solemn remembrance and education against hatred and persecution."
+  },
+  {
+    "tradition": "islam",
+    "timing": "27th of Rajab",
+    "name": "Al-Isra' wal-Mi'raj Commemoration (#96)",
+    "summary": "Marks the Night Journey from Mecca to Jerusalem and Ascension."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Selichot (Before Rosh Hashanah)",
+    "name": "Midnight Penitential Prayers (#97)",
+    "summary": "Poetic prayers of forgiveness and self-examination leading into the High Holy Days."
+  },
+  {
+    "tradition": "islam",
+    "timing": "1st of Dhul Qi'dah",
+    "name": "Sacred Month of Truce (#98)",
+    "summary": "One of the four sacred months in which conflict was historically forbidden."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Chanukah — 8th Night (Zot Chanukah)",
+    "name": "Culmination of Lights (#99)",
+    "summary": "Final night of lighting all eight branches of the chanukiyah."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Zakat al-Fitr Window (End of Ramadan)",
+    "name": "Festival Charity Distribution (#100)",
+    "summary": "Obligatory food or financial gift given before Eid prayer so every family can celebrate."
   }
 ]

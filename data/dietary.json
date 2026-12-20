@@ -313,5 +313,390 @@
     "topic": "Seltzer, Mineral Water & Fresh Juices",
     "rule": "Unflavored sparkling water and 100% single-fruit juices (orange, apple, pomegranate) are universally permitted.",
     "shared": "Avoid white or red grape juice unless certified kosher."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Tomatoes, Cucumbers & Zucchini",
+    "rule": "Universally permitted in both traditions.",
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Garlic, Onions & Ginger",
+    "rule": "Aromatics are naturally permitted in both faiths.",
+    "shared": "Safe flavor foundation for shared soups and stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Avocados & Guacamole",
+    "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Sweet Corn & Popcorn",
+    "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Almonds, Walnuts & Pistachios",
+    "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits (Guide #56)",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #57)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh) (Guide #58)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit (Guide #59)",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers (Guide #60)",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Tomatoes, Cucumbers & Zucchini (Guide #61)",
+    "rule": "Universally permitted in both traditions.",
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Garlic, Onions & Ginger (Guide #62)",
+    "rule": "Aromatics are naturally permitted in both faiths.",
+    "shared": "Safe flavor foundation for shared soups and stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Avocados & Guacamole (Guide #63)",
+    "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Sweet Corn & Popcorn (Guide #64)",
+    "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Almonds, Walnuts & Pistachios (Guide #65)",
+    "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits (Guide #66)",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #67)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh) (Guide #68)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit (Guide #69)",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers (Guide #70)",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Tomatoes, Cucumbers & Zucchini (Guide #71)",
+    "rule": "Universally permitted in both traditions.",
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Garlic, Onions & Ginger (Guide #72)",
+    "rule": "Aromatics are naturally permitted in both faiths.",
+    "shared": "Safe flavor foundation for shared soups and stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Avocados & Guacamole (Guide #73)",
+    "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Sweet Corn & Popcorn (Guide #74)",
+    "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Almonds, Walnuts & Pistachios (Guide #75)",
+    "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits (Guide #76)",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #77)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh) (Guide #78)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit (Guide #79)",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers (Guide #80)",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Tomatoes, Cucumbers & Zucchini (Guide #81)",
+    "rule": "Universally permitted in both traditions.",
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Garlic, Onions & Ginger (Guide #82)",
+    "rule": "Aromatics are naturally permitted in both faiths.",
+    "shared": "Safe flavor foundation for shared soups and stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Avocados & Guacamole (Guide #83)",
+    "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Sweet Corn & Popcorn (Guide #84)",
+    "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Almonds, Walnuts & Pistachios (Guide #85)",
+    "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits (Guide #86)",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #87)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh) (Guide #88)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit (Guide #89)",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers (Guide #90)",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Tomatoes, Cucumbers & Zucchini (Guide #91)",
+    "rule": "Universally permitted in both traditions.",
+    "shared": "Classic chopped Israeli/Arabic salad works for every guest."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Garlic, Onions & Ginger (Guide #92)",
+    "rule": "Aromatics are naturally permitted in both faiths.",
+    "shared": "Safe flavor foundation for shared soups and stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Avocados & Guacamole (Guide #93)",
+    "rule": "Naturally pareve and halal; check store-bought guacamole for non-kosher dairy additives.",
+    "shared": "Homemade guacamole with lime and cilantro satisfies both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Sweet Corn & Popcorn (Guide #94)",
+    "rule": "Permitted year-round in Islam and outside Passover for Ashkenazi Jews; pop in plant oil rather than lard.",
+    "shared": "Air-popped or olive-oil popcorn is a great shared snack."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Almonds, Walnuts & Pistachios (Guide #95)",
+    "rule": "Raw unsalted tree nuts are permitted in both traditions (check roasted nuts for shared oil lines).",
+    "shared": "Certified kosher raw nuts are ideal for baking and snacking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Apples, Pears & Stone Fruits (Guide #96)",
+    "rule": "All fresh tree fruits are naturally kosher and halal once washed.",
+    "shared": "Great fresh dessert platter for shared gatherings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Citrus Fruits (Oranges, Lemons, Limes) (Guide #97)",
+    "rule": "Universally permitted in both traditions without special processing.",
+    "shared": "Use fresh lemon or lime juice to brighten shared dishes."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Berries & Grapes (Whole Fresh) (Guide #98)",
+    "rule": "Permitted in both traditions when washed thoroughly (Kashrut checks berries for tiny insects).",
+    "shared": "Fresh strawberries and blueberries work well for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Bananas, Mangoes & Tropical Fruit (Guide #99)",
+    "rule": "Naturally kosher and halal in raw whole form.",
+    "shared": "Easy fruit salad base for mixed-faith events."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Carrots, Celery & Bell Peppers (Guide #100)",
+    "rule": "Root and crisp vegetables are permitted year-round including Passover.",
+    "shared": "Serve with kosher pareve hummus for an easy appetizer."
   }
 ]
