@@ -173,6 +173,41 @@
 
   </main>
 
+    <!-- Split Left/Right Local Places of Worship Footer -->
+  <footer id="app-footer" class="worship-footer" data-filter="both">
+    <div class="footer-inner">
+      <div class="footer-split-header">
+        <!-- LEFT SECTION: Find Local Places of Worship by Zip Code -->
+        <div class="footer-box">
+          <div>
+            <strong>Local Places of Worship</strong>
+            <span id="active-zip-label" class="muted" style="margin-left:0.4rem;"></span>
+            <p class="muted" style="margin-top:0.25rem;">Enter your 5-digit zip code to see local synagogues, mosques, and service times.</p>
+          </div>
+          <div class="zip-controls">
+            <input type="text" id="zip-input" placeholder="Zip code (e.g. 13901)" maxlength="5" inputmode="numeric" />
+            <button id="save-zip-btn" class="action-btn">Set Zip</button>
+          </div>
+        </div>
+
+        <!-- RIGHT SECTION: $9.99/mo per Zip Code Congregation Sponsorship -->
+        <div class="footer-box sponsor-box">
+          <div>
+            <div class="card-tag both-tag" style="margin-bottom:0.35rem;">$9.99 / Month per Zip Code</div>
+            <h3>List Your Synagogue or Mosque</h3>
+            <p class="muted" style="margin-top:0.25rem;">Help local worshippers and travelers find your Shabbat, Jumu'ah, and daily prayer services.</p>
+          </div>
+          <a href="https://stripe.com" target="_blank" rel="noopener" class="sponsor-cta-btn">
+            Advertise by Zip Code ($9.99/mo) →
+          </a>
+        </div>
+      </div>
+
+      <div id="worship-grid" class="tradition-grid"></div>
+    </div>
+  </footer>
+
+
   <script src="data/solar.js"></script>
   <script src="app.js"></script>
 </body>
