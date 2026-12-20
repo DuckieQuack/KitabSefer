@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,31 +12,36 @@
   <header class="app-header">
     <div class="brand">
       <h1>KitabSefer</h1>
-      <span class="subtitle">סֵפֶר • كِتَاب — Offline-Ready Companion</span>
+      <span class="subtitle" data-i18n="subtitle">סֵפֶר • كِتَاب — Offline-Ready Companion</span>
     </div>
     <div class="header-actions">
-      <button id="export-txt-btn" class="action-btn" title="Download all data as a text file">Export (.txt)</button>
-      <div id="status-badge" class="badge">Offline Ready</div>
+      <select id="lang-select" class="action-btn" aria-label="Language">
+        <option value="en">English</option>
+        <option value="he">עברית (Hebrew)</option>
+        <option value="ar">العربية (Arabic)</option>
+      </select>
+      <button id="export-txt-btn" class="action-btn" data-i18n="export_btn" title="Download all data as a text file">Export (.txt)</button>
+      <div id="status-badge" class="badge" data-i18n="offline_badge">Offline Ready</div>
     </div>
   </header>
 
   <!-- Global 3-State Filter Bar (Controls every page) -->
   <section class="filter-bar" aria-label="Tradition Filter">
-    <span class="filter-label">Display:</span>
+    <span class="filter-label" data-i18n="display_label">Display:</span>
     <div class="filter-group" role="group">
-      <button class="filter-btn active" data-filter-val="both">Both</button>
-      <button class="filter-btn" data-filter-val="jewish">Jewish</button>
-      <button class="filter-btn" data-filter-val="islam">Islam</button>
+      <button class="filter-btn active" data-filter-val="both" data-i18n="filter_both">Both</button>
+      <button class="filter-btn" data-filter-val="jewish" data-i18n="filter_jewish">Jewish</button>
+      <button class="filter-btn" data-filter-val="islam" data-i18n="filter_islam">Islam</button>
     </div>
   </section>
 
   <!-- Page Navigation Tabs -->
   <nav class="nav-tabs">
-    <button class="tab-btn active" data-tab="prayer">Prayer & Times</button>
-    <button class="tab-btn" data-tab="texts">Texts & Law</button>
-    <button class="tab-btn" data-tab="calendar">Calendars</button>
-    <button class="tab-btn" data-tab="dietary">Dietary & Table</button>
-    <button class="tab-btn" data-tab="stories">Shared Stories</button>
+    <button class="tab-btn active" data-tab="prayer" data-i18n="tab_prayer">Prayer & Times</button>
+    <button class="tab-btn" data-tab="texts" data-i18n="tab_texts">Texts & Law</button>
+    <button class="tab-btn" data-tab="calendar" data-i18n="tab_calendar">Calendars</button>
+    <button class="tab-btn" data-tab="dietary" data-i18n="tab_dietary">Dietary & Table</button>
+    <button class="tab-btn" data-tab="stories" data-i18n="tab_stories">Shared Stories</button>
   </nav>
 
   <!-- Main Content Area controlled by data-filter="both|jewish|islam" -->
@@ -45,20 +50,20 @@
     <!-- TAB 1: PRAYER & TIMES -->
     <section id="tab-prayer" class="tab-panel active">
       <div class="panel-top">
-        <h2>Daily Prayer & Times</h2>
-        <button id="locate-btn" class="action-btn">Update GPS Location</button>
+        <h2 data-i18n="prayer_heading">Daily Prayer & Times</h2>
+        <button id="locate-btn" class="action-btn" data-i18n="gps_btn">Update GPS Location</button>
       </div>
       <p id="location-display" class="muted">Calculating solar times...</p>
       <div class="tradition-grid">
         <article class="card" data-tradition="jewish">
           <div class="card-tag jewish-tag">Jewish • Zmanim</div>
-          <h3>Halakhic Times</h3>
+          <h3 data-i18n="zmanim_title">Halakhic Times</h3>
           <p id="mizrach-bearing" class="muted"></p>
           <ul id="zmanim-list" class="data-list"></ul>
         </article>
         <article class="card" data-tradition="islam">
           <div class="card-tag islam-tag">Islam • Salah</div>
-          <h3>Daily Prayer Schedule</h3>
+          <h3 data-i18n="salah_title">Daily Prayer Schedule</h3>
           <p id="qibla-bearing" class="muted"></p>
           <ul id="salah-list" class="data-list"></ul>
         </article>
@@ -68,15 +73,15 @@
     <!-- TAB 2: TEXTS & LAW -->
     <section id="tab-texts" class="tab-panel">
       <div class="panel-top">
-        <h2>Sacred Texts & Legal Rulings</h2>
-        <input type="search" id="text-search" placeholder="Search Torah, Talmud, Quran, Fiqh..." />
+        <h2 data-i18n="texts_heading">Sacred Texts & Legal Rulings</h2>
+        <input type="search" id="text-search" data-i18n-placeholder="search_texts" placeholder="Search Torah, Talmud, Quran, Fiqh..." />
       </div>
       <div id="texts-grid" class="tradition-grid"></div>
     </section>
 
     <!-- TAB 3: CALENDARS -->
     <section id="tab-calendar" class="tab-panel">
-      <h2>Lunar & Sacred Calendars</h2>
+      <h2 data-i18n="calendar_heading">Lunar & Sacred Calendars</h2>
       <div class="tradition-grid">
         <article class="card" data-tradition="jewish">
           <div class="card-tag jewish-tag">Hebrew Calendar</div>
@@ -96,15 +101,15 @@
     <!-- TAB 4: DIETARY & SHARED TABLE -->
     <section id="tab-dietary" class="tab-panel">
       <div class="panel-top">
-        <h2>Dietary & Shared Table Rules</h2>
-        <input type="search" id="diet-search" placeholder="Check food (e.g., meat, fish, wine, gelatin)..." />
+        <h2 data-i18n="dietary_heading">Dietary & Shared Table Rules</h2>
+        <input type="search" id="diet-search" data-i18n-placeholder="search_diet" placeholder="Check food (e.g., meat, fish, wine, gelatin)..." />
       </div>
       <div id="dietary-grid" class="tradition-grid"></div>
     </section>
 
     <!-- TAB 5: SHARED STORIES -->
     <section id="tab-stories" class="tab-panel">
-      <h2>Shared Heritage & Positive Narratives</h2>
+      <h2 data-i18n="stories_heading">Shared Heritage & Positive Narratives</h2>
       <div id="stories-grid" class="tradition-grid"></div>
     </section>
 
