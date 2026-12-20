@@ -18,7 +18,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate 100 items per data JSON
+      - name: Install translator library
+        run: pip install deep-translator
+
+      - name: Generate & translate offline data JSONs
         run: python3 scripts/build_100.py
 
       - name: Commit generated data files
@@ -26,5 +29,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add data/*.json
-          git commit -m "Populate 100 entries across texts, dietary, stories, and calendars" || exit 0
+          git commit -m "Add Hebrew and Arabic offline translations to data files" || exit 0
           git push
