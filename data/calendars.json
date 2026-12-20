@@ -1,0 +1,122 @@
+[
+  {
+    "tradition": "jewish",
+    "timing": "Weekly • Friday Sunset to Saturday Nightfall",
+    "name": "Shabbat (The Sabbath)",
+    "summary": "Weekly day of rest, family meals, Torah reading, and prayer commemorating Creation and the Exodus."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Weekly • Friday Midday",
+    "name": "Yawm al-Jumu'ah (Friday Congregational Prayer)",
+    "summary": "Weekly congregational sermon (Khutbah) and midday prayer, emphasized for charity, reflection, and community gathering."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tishrei 1–2 (Autumn)",
+    "name": "Rosh Hashanah (Jewish New Year)",
+    "summary": "Marks the start of the High Holy Days and the Ten Days of Repentance, featuring the sounding of the Shofar and apples dipped in honey."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Muharram 1 (Islamic New Year)",
+    "name": "Ra's as-Sanah al-Hijriyah (Hijri New Year)",
+    "summary": "Marks the beginning of the Islamic lunar year and commemorates the Hijrah (migration) of Prophet Muhammad from Mecca to Medina."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tishrei 10 (Autumn)",
+    "name": "Yom Kippur (Day of Atonement)",
+    "summary": "The holiest day of the Jewish year, observed with a 25-hour complete fast, prayer, repentance, and seeking forgiveness from God and neighbors."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Muharram 10",
+    "name": "Day of Ashura",
+    "summary": "A recommended day of voluntary fasting commemorating God's deliverance of Prophet Musa (Moses) and the Israelites from Pharaoh."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Tishrei 15–21 (Autumn)",
+    "name": "Sukkot (Feast of Tabernacles)",
+    "summary": "Seven-day harvest festival where families eat and dwell in temporary outdoor booths (sukkot) remembering divine protection in the wilderness."
+  },
+  {
+    "tradition": "islam",
+    "timing": "9th Month • Ramadan (All Month)",
+    "name": "Month of Ramadan",
+    "summary": "Sacred month of daily fasting from dawn (Fajr) to sunset (Maghrib), increased Quran recitation, night prayers (Taraweeh), and charity."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Kislev 25 – Tevet 2 (Winter)",
+    "name": "Hanukkah (Festival of Lights)",
+    "summary": "Eight-day celebration commemorating the rededication of the Second Temple in Jerusalem and the miracle of the menorah oil."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Ramadan • Last 10 Nights",
+    "name": "Laylat al-Qadr (Night of Decree)",
+    "summary": "Celebrated during the odd nights of the final ten days of Ramadan, commemorating the first revelation of the Quran."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Adar 14 (Late Winter / Spring)",
+    "name": "Purim",
+    "summary": "Joyful festival celebrating the rescue of the Jewish people in ancient Persia, observed with reading the Megillah, festive meals, and gifts to the poor."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Shawwal 1",
+    "name": "Eid al-Fitr (Festival of Breaking the Fast)",
+    "summary": "Celebratory holiday marking the completion of Ramadan with morning congregational prayer, mandatory charity (Zakat al-Fitr), and family feasts."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Nisan 15–22 (Spring)",
+    "name": "Passover (Pesach)",
+    "summary": "Eight-day festival commemorating the Exodus from Egypt, marked by the Passover Seder and eating unleavened bread (Matzah) instead of chametz."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Dhul Hijjah 8–12",
+    "name": "Hajj & Day of Arafah (Dhul Hijjah 9)",
+    "summary": "The annual pilgrimage to Mecca, peaking on the Day of Arafah—a major day of prayer and voluntary fasting for those not on pilgrimage."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Sivan 6 (Late Spring)",
+    "name": "Shavuot (Feast of Weeks)",
+    "summary": "Commemorates the giving of the Torah at Mount Sinai, traditionally observed with all-night Torah study and dairy meals."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Dhul Hijjah 10–13",
+    "name": "Eid al-Adha (Festival of Sacrifice)",
+    "summary": "Commemorates Prophet Ibrahim's (Abraham's) devotion and willingness to sacrifice his son in obedience to God, celebrated with prayer and sharing meat with those in need."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "1st of Every Hebrew Month",
+    "name": "Rosh Chodesh (New Moon)",
+    "summary": "Monthly celebration marking the sighting of the new crescent moon and the start of a new Hebrew lunar month."
+  },
+  {
+    "tradition": "islam",
+    "timing": "13th, 14th & 15th of Every Hijri Month",
+    "name": "Ayyam al-Bid (The White Days)",
+    "summary": "Recommended days of voluntary fasting coinciding with the full moon in the middle of each Islamic lunar month."
+  },
+  {
+    "tradition": "jewish",
+    "timing": "Av 9 (Summer)",
+    "name": "Tisha B'Av",
+    "summary": "Annual 25-hour fast day mourning the destruction of the First and Second Temples in Jerusalem and historical tragedies."
+  },
+  {
+    "tradition": "islam",
+    "timing": "Weekly • Mondays & Thursdays",
+    "name": "Sunnah Voluntary Fasting Days",
+    "summary": "Observed weekly by many Muslims following prophetic tradition as days of spiritual mindfulness and gratitude."
+  }
+]
