@@ -23,22 +23,64 @@
   {
     "tradition": "both",
     "badge": "Shared Table",
+    "topic": "Shellfish & Bottom-Feeders",
+    "rule": "Shrimp, crab, lobster, and oysters are strictly forbidden in Kashrut and prohibited in certain Islamic legal schools (such as Hanafi).",
+    "shared": "Stick to scaled fish (salmon, trout, tilapia, tuna) when serving seafood to mixed-faith guests."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
     "topic": "Wine, Grape Juice & Cooking Alcohol",
     "rule": "Kosher wine is permitted in Judaism but prohibited in Islam due to alcohol content; unfermented grape juice or sparkling cider works for both.",
     "shared": "Avoid wine reductions, rum extracts, or beer batters when preparing a shared meal."
   },
   {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Cheese & Dairy Products",
+    "rule": "Kosher cheese requires certified microbial or kosher rennet; Halal cheese avoids animal rennet from non-halal sources.",
+    "shared": "Certified Kosher cheese made with microbial or vegetable enzymes satisfies both standards."
+  },
+  {
     "tradition": "jewish",
     "badge": "Kashrut",
-    "topic": "Gelatin & Rennet",
-    "rule": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork-derived gelatin is not kosher.",
+    "topic": "Meat & Dairy Separation",
+    "rule": "Meat and dairy products cannot be cooked, served, or eaten together, and observant kitchens keep separate dishes, utensils, and waiting times.",
+    "shared": "Serving a plant-based (pareve) or scaled-fish menu avoids meat-and-dairy conflicts completely."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Vanilla Extract & Flavorings",
+    "rule": "Standard liquid vanilla extract contains 35%+ ethanol; many observant Muslims prefer alcohol-free glycerin extracts, vanilla bean paste, or powder.",
+    "shared": "Use pure vanilla bean powder or alcohol-free kosher vanilla extract for shared baking."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Gelatin & Marshmallows",
+    "rule": "Must come from kosher-slaughtered animals, kosher fish, or plant/microbial sources; standard pork or non-kosher beef gelatin is not permitted.",
     "shared": "Plant-based agar-agar or certified kosher fish gelatin works for both."
   },
   {
     "tradition": "islam",
     "badge": "Halal",
-    "topic": "Gelatin & Vanilla Extract",
-    "rule": "Gelatin must come from halal bovine, marine, or plant sources. Alcohol-free vanilla flavorings are preferred over ethanol extracts.",
-    "shared": "Choose alcohol-free vanilla powder/paste and plant-based thickeners for shared desserts."
+    "topic": "Bread, Yeast & L-Cysteine",
+    "rule": "Commercial breads sometimes use L-cysteine (dough conditioner) or mono/diglycerides from animal sources.",
+    "shared": "Look for certified Kosher Pareve breads made with plant-based oils and conditioners."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Eggs, Honey & Olive Oil",
+    "rule": "Eggs from kosher/halal birds (checked for blood spots), pure honey, and extra-virgin olive oil are universally permitted in both traditions.",
+    "shared": "Mediterranean dips (hummus, baba ganoush, tahini) with fresh pita are naturally shared-table friendly."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Fast-Breaking Hospitality (Iftar & Break-Fast)",
+    "rule": "Both traditions break fasts with water, dates, fruit, and light soups before a main meal.",
+    "shared": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities."
   }
 ]
