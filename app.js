@@ -127,6 +127,7 @@ let DATA = { texts: [], dietary: [], stories: [], calendars: [] };
 let userNotes = JSON.parse(localStorage.getItem('kitabsefer_notes') || '[]');
 let userBookmarks = JSON.parse(localStorage.getItem('kitabsefer_bookmarks') || '[]');
 let userStories = JSON.parse(localStorage.getItem('kitabsefer_user_stories') || '[]');
+let activeTextChip = 'all';
 const LIMITS = { texts: 24, dietary: 24, stories: 24, calendars: 24 };
 function saveStorage() {
   localStorage.setItem('kitabsefer_notes', JSON.stringify(userNotes));
@@ -139,7 +140,7 @@ function isBookmarked(id) {
 }
 
 function toggleBookmark(item) {
-  const idx = userBookmarks.findIndex(b => b.id === id);
+  const idx = userBookmarks.findIndex(b => b.id === item.id);
   if (idx > -1) {
     userBookmarks.splice(idx, 1);
   } else {
@@ -200,7 +201,7 @@ langSelect.value = currentLang;
 langSelect.addEventListener('change', e => applyLanguage(e.target.value));
 
 const mainEl = document.getElementById('app-main');
-const filterBtns = document.querySelectorAll('.filter-btn');
+const filterBtns = document.querySelectorAll('.filter-bar .filter-btn');
 
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
@@ -260,9 +261,17 @@ function moreBtnHtml(id, total, shown) {
 }
 function renderTexts(query = '') {
   const q = query.toLowerCase();
-  const filtered = DATA.texts.filter(i =>
-    i.source.toLowerCase().includes(q) || i.text.toLowerCase().includes(q) || i.law.toLowerCase().includes(q)
-  );
+  const filtered = DATA.texts.filter(i => {
+    const matchesQuery = i.source.toLowerCase().includes(q) || i.text.toLowerCase().includes(q) || i.law.toLowerCase().includes(q);
+    if (!matchesQuery) return false;
+    const src = i.source.toLowerCase();
+    if (activeTextChip === 'torah') return i.tradition === 'jewish' && (src.includes('torah') || src.includes('psalms') || src.includes('deuteronomy') || src.includes('leviticus') || src.includes('exodus') || src.includes('proverbs') || src.includes('micah'));
+    if (activeTextChip === 'halakha') return i.tradition === 'jewish' && (src.includes('mishneh') || src.includes('pirkei') || src.includes('talmud') || src.includes('mishnah'));
+    if (activeTextChip === 'quran') return i.tradition === 'islam' && src.includes('quran');
+    if (activeTextChip === 'hadith') return i.tradition === 'islam' && src.includes('hadith');
+    return true;
+  });
+
   const visible = filtered.slice(0, LIMITS.texts);
   const grid = document.getElementById('texts-grid');
 
@@ -290,6 +299,16 @@ function renderTexts(query = '') {
     renderTexts(query);
   });
 }
+
+document.querySelectorAll('#text-chips [data-chip]').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('#text-chips [data-chip]').forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    activeTextChip = chip.dataset.chip;
+    LIMITS.texts = 24;
+    renderTexts(document.getElementById('text-search').value);
+  });
+});
 
 function renderCalendarEvents(query = '') {
   const q = query.toLowerCase();
