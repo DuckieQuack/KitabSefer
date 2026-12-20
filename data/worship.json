@@ -1,0 +1,26 @@
+[
+  {
+    "zipPrefix": "139",
+    "tradition": "jewish",
+    "name": "Local Binghamton Synagogue / Chabad",
+    "serviceTimes": "Shabbat & Daily Minyanim • Check schedule",
+    "address": "Binghamton / Vestal, NY (139xx)",
+    "url": "https://github.io"
+  },
+  {
+    "zipPrefix": "139",
+    "tradition": "islam",
+    "name": "Local Southern Tier Mosque / Islamic Center",
+    "serviceTimes": "5 Daily Salah & Friday Jumu'ah",
+    "address": "Binghamton / Johnson City, NY (139xx)",
+    "url": "https://github.io"
+  },
+  {
+    "zipPrefix": "default",
+    "tradition": "both",
+    "name": "Feature Your Synagogue, Mosque, or Community Center",
+    "serviceTimes": "Reach local worshippers & travelers • $9.99/mo per zip code",
+    "address": "Sponsored Community Listing • Instant checkout via Stripe",
+    "url": "https://stripe.com"
+  }
+]
