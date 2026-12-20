@@ -16,6 +16,7 @@ const I18N = {
     tab_calendar: 'Calendars',
     tab_dietary: 'Dietary & Table',
     tab_stories: 'Shared Stories',
+    tab_notes: 'Notes & Bookmarks',
     welcome_title: 'Welcome to KitabSefer!',
     welcome_prompt: 'What should we call you?',
     name_placeholder: 'Enter your name...',
@@ -30,7 +31,14 @@ const I18N = {
     calendar_heading: 'Lunar & Sacred Calendars',
     dietary_heading: 'Dietary & Shared Table Rules',
     search_diet: 'Check food (e.g., meat, fish, wine, gelatin)...',
-    stories_heading: 'Shared Heritage & Positive Narratives'
+    stories_heading: 'Shared Heritage & Positive Narratives',
+    notes_heading: 'Personal Notes & Saved Bookmarks',
+    notes_sub: 'Saved 100% offline on your device and included when you click Export (.txt).',
+    note_title_ph: 'Note title (e.g., Shabbat & Jumu\'ah reflection)...',
+    note_body_ph: 'Write your study note, prayer reminder, or recipe idea...',
+    add_note_btn: 'Save Note',
+    saved_notes_title: 'My Notes',
+    saved_bookmarks_title: 'Bookmarked Passages & Rules'
   },
   he: {
     subtitle: 'סֵפֶר • كِتَاب — מדריך לא מקוון',
@@ -45,6 +53,7 @@ const I18N = {
     tab_calendar: 'לוחות שנה',
     tab_dietary: 'כשרות ושולחן משותף',
     tab_stories: 'סיפורים משותפים',
+    tab_notes: 'הערות וסימניות',
     welcome_title: 'ברוכים הבאים ל-KitabSefer!',
     welcome_prompt: 'איך לקרוא לך?',
     name_placeholder: 'הכנס את שמך...',
@@ -59,7 +68,14 @@ const I18N = {
     calendar_heading: 'לוחות שנה עברי והיג׳רי',
     dietary_heading: 'כללי תזונה ושולחן משותף',
     search_diet: 'בדוק מזון (בשר, דגים, יין, ג׳לטין)...',
-    stories_heading: 'מורשת משותפת וסיפורים'
+    stories_heading: 'מורשת משותפת וסיפורים',
+    notes_heading: 'הערות אישיות וסימניות שמורות',
+    notes_sub: 'נשמר במכשירך ללא חיבור לרשת ונכלל בייצוא (.txt).',
+    note_title_ph: 'כותרת ההערה...',
+    note_body_ph: 'כתוב הערת לימוד, תזכורת או רעיון...',
+    add_note_btn: 'שמור הערה',
+    saved_notes_title: 'ההערות שלי',
+    saved_bookmarks_title: 'קטעים וכללים שמורים'
   },
   ar: {
     subtitle: 'סֵפֶר • كِتَاب — رفيق بدون إنترنت',
@@ -74,6 +90,7 @@ const I18N = {
     tab_calendar: 'التقويم',
     tab_dietary: 'الطعام والمائدة المشتركة',
     tab_stories: 'قصص مشتركة',
+    tab_notes: 'الملاحظات والمحفوظات',
     welcome_title: 'مرحباً بك في KitabSefer!',
     welcome_prompt: 'بماذا تحب أن نناديك؟',
     name_placeholder: 'أدخل اسمك...',
@@ -88,7 +105,14 @@ const I18N = {
     calendar_heading: 'التقويم الهجري والعبري',
     dietary_heading: 'أحكام الطعام والمائدة المشتركة',
     search_diet: 'ابحث عن طعام (لحم، سمك، جيلاتين)...',
-    stories_heading: 'التراث والقصص المشتركة'
+    stories_heading: 'التراث والقصص المشتركة',
+    notes_heading: 'ملاحظاتي الشخصية والمحفوظات',
+    notes_sub: 'تُحفظ على جهازك بدون إنترنت وتُضاف عند التصدير (.txt).',
+    note_title_ph: 'عنوان الملاحظة...',
+    note_body_ph: 'اكتب ملاحظة دراسية أو تذكيراً...',
+    add_note_btn: 'حفظ الملاحظة',
+    saved_notes_title: 'ملاحظاتي',
+    saved_bookmarks_title: 'النصوص والأحكام المحفوظة'
   }
 };
 
@@ -100,6 +124,31 @@ const GREETINGS = {
 
 let currentLang = localStorage.getItem('kitabsefer_lang') || 'en';
 let DATA = { texts: [], dietary: [], stories: [] };
+let userNotes = JSON.parse(localStorage.getItem('kitabsefer_notes') || '[]');
+let userBookmarks = JSON.parse(localStorage.getItem('kitabsefer_bookmarks') || '[]');
+
+function saveStorage() {
+  localStorage.setItem('kitabsefer_notes', JSON.stringify(userNotes));
+  localStorage.setItem('kitabsefer_bookmarks', JSON.stringify(userBookmarks));
+}
+
+function isBookmarked(id) {
+  return userBookmarks.some(b => b.id === id);
+}
+
+function toggleBookmark(item) {
+  const idx = userBookmarks.findIndex(b => b.id === item.id);
+  if (idx > -1) {
+    userBookmarks.splice(idx, 1);
+  } else {
+    userBookmarks.unshift(item);
+  }
+  saveStorage();
+  renderTexts(document.getElementById('text-search').value);
+  renderDietary(document.getElementById('diet-search').value);
+  renderStories();
+  renderBookmarks();
+}
 
 function renderUserGreeting() {
   const savedName = localStorage.getItem('kitabsefer_username');
@@ -202,14 +251,37 @@ function renderTexts(query = '') {
     item.text.toLowerCase().includes(q) ||
     item.law.toLowerCase().includes(q)
   );
-  document.getElementById('texts-grid').innerHTML = filtered.map(item => `
-    <article class="card" data-tradition="${item.tradition}">
-      <div class="card-tag ${item.tradition}-tag">${item.source}</div>
-      <p class="script-line" dir="rtl">${item.script}</p>
-      <p><strong>"${item.text}"</strong></p>
-      <p class="muted" style="margin-top:0.4rem;">${item.law}</p>
-    </article>
-  `).join('');
+  const grid = document.getElementById('texts-grid');
+  grid.innerHTML = filtered.map((item, idx) => {
+    const id = `text-${item.source}`;
+    const saved = isBookmarked(id);
+    return `
+      <article class="card" data-tradition="${item.tradition}">
+        <div class="card-top">
+          <div class="card-tag ${item.tradition}-tag">${item.source}</div>
+          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="text" data-bm-idx="${idx}">
+            ${saved ? '★ Saved' : '☆ Bookmark'}
+          </button>
+        </div>
+        <p class="script-line" dir="rtl">${item.script}</p>
+        <p><strong>"${item.text}"</strong></p>
+        <p class="muted" style="margin-top:0.4rem;">${item.law}</p>
+      </article>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('[data-bm-type="text"]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = filtered[Number(btn.dataset.bmIdx)];
+      toggleBookmark({
+        id: `text-${item.source}`,
+        tradition: item.tradition,
+        tag: item.source,
+        title: item.text,
+        detail: item.law
+      });
+    });
+  });
 }
 
 function renderDietary(query = '') {
@@ -219,24 +291,124 @@ function renderDietary(query = '') {
     d.rule.toLowerCase().includes(q) ||
     (d.shared && d.shared.toLowerCase().includes(q))
   );
-  document.getElementById('dietary-grid').innerHTML = filtered.map(d => `
-    <article class="card" data-tradition="${d.tradition}">
-      <div class="card-tag ${d.tradition}-tag">${d.badge}</div>
-      <h3>${d.topic}</h3>
-      <p style="margin-top:0.4rem;">${d.rule}</p>
-      ${d.shared ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${d.shared}</p>` : ''}
-    </article>
-  `).join('');
+  const grid = document.getElementById('dietary-grid');
+  grid.innerHTML = filtered.map((d, idx) => {
+    const id = `diet-${d.topic}`;
+    const saved = isBookmarked(id);
+    return `
+      <article class="card" data-tradition="${d.tradition}">
+        <div class="card-top">
+          <div class="card-tag ${d.tradition}-tag">${d.badge}</div>
+          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="diet" data-bm-idx="${idx}">
+            ${saved ? '★ Saved' : '☆ Bookmark'}
+          </button>
+        </div>
+        <h3>${d.topic}</h3>
+        <p style="margin-top:0.4rem;">${d.rule}</p>
+        ${d.shared ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${d.shared}</p>` : ''}
+      </article>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('[data-bm-type="diet"]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const d = filtered[Number(btn.dataset.bmIdx)];
+      toggleBookmark({
+        id: `diet-${d.topic}`,
+        tradition: d.tradition,
+        tag: d.badge,
+        title: d.topic,
+        detail: d.rule
+      });
+    });
+  });
+}
+function renderStories() {
+  const grid = document.getElementById('stories-grid');
+  grid.innerHTML = DATA.stories.map((s, idx) => {
+    const id = `story-${s.title}`;
+    const saved = isBookmarked(id);
+    return `
+      <article class="card" data-tradition="${s.tradition}">
+        <div class="card-top">
+          <div class="card-tag both-tag">Shared Heritage</div>
+          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="story" data-bm-idx="${idx}">
+            ${saved ? '★ Saved' : '☆ Bookmark'}
+          </button>
+        </div>
+        <h3>${s.title}</h3>
+        <p style="margin-top:0.4rem;">${s.summary}</p>
+      </article>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('[data-bm-type="story"]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const s = DATA.stories[Number(btn.dataset.bmIdx)];
+      toggleBookmark({
+        id: `story-${s.title}`,
+        tradition: s.tradition,
+        tag: 'Shared Heritage',
+        title: s.title,
+        detail: s.summary
+      });
+    });
+  });
 }
 
-function renderStories() {
-  document.getElementById('stories-grid').innerHTML = DATA.stories.map(s => `
-    <article class="card" data-tradition="${s.tradition}">
-      <div class="card-tag both-tag">Shared Heritage</div>
-      <h3>${s.title}</h3>
-      <p style="margin-top:0.4rem;">${s.summary}</p>
+function renderNotes() {
+  const grid = document.getElementById('notes-grid');
+  if (userNotes.length === 0) {
+    grid.innerHTML = '<p class="muted">No personal notes yet. Use the box above to add one.</p>';
+    return;
+  }
+  grid.innerHTML = userNotes.map((n, idx) => `
+    <article class="card" data-tradition="${n.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${n.tradition}-tag">${n.tradition.toUpperCase()} • ${n.date}</div>
+        <button class="mini-btn delete-btn" data-del-note="${idx}">Delete</button>
+      </div>
+      <h3>${n.title}</h3>
+      <p style="margin-top:0.4rem; white-space:pre-wrap;">${n.body}</p>
     </article>
   `).join('');
+
+  grid.querySelectorAll('[data-del-note]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      userNotes.splice(Number(btn.dataset.delNote), 1);
+      saveStorage();
+      renderNotes();
+    });
+  });
+}
+
+function renderBookmarks() {
+  const grid = document.getElementById('bookmarks-grid');
+  if (userBookmarks.length === 0) {
+    grid.innerHTML = '<p class="muted">Tap "☆ Bookmark" on any passage, dietary rule, or story to save it here.</p>';
+    return;
+  }
+  grid.innerHTML = userBookmarks.map((b, idx) => `
+    <article class="card" data-tradition="${b.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${b.tradition}-tag">${b.tag}</div>
+        <button class="mini-btn delete-btn" data-del-bm="${idx}">Remove</button>
+      </div>
+      <h3>${b.title}</h3>
+      <p class="muted" style="margin-top:0.4rem;">${b.detail}</p>
+    </article>
+  `).join('');
+
+  grid.querySelectorAll('[data-del-bm]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      userBookmarks.splice(Number(btn.dataset.delBm), 1);
+      saveStorage();
+      renderBookmarks();
+      renderTexts(document.getElementById('text-search').value);
+      renderDietary(document.getElementById('diet-search').value);
+      renderStories();
+    });
+  });
 }
 
 function exportAllDataToText() {
@@ -250,25 +422,31 @@ function exportAllDataToText() {
     `Active Filter: ${(localStorage.getItem('kitabsefer_filter') || 'both').toUpperCase()}`,
     `Language: ${currentLang.toUpperCase()}`,
     `Location: ${localStorage.getItem('kitabsefer_coords') || 'Binghamton, NY (Default)'}\n`,
-    '[SACRED TEXTS & LAW]'
+    '[MY PERSONAL NOTES]'
   ];
 
+  if (userNotes.length === 0) {
+    lines.push('No personal notes saved.\n');
+  } else {
+    userNotes.forEach(n => {
+      lines.push(`- [${n.tradition.toUpperCase()} | ${n.date}] ${n.title}`);
+      lines.push(`  ${n.body}\n`);
+    });
+  }
+
+  lines.push('[SAVED BOOKMARKS]');
+  if (userBookmarks.length === 0) {
+    lines.push('No bookmarks saved.\n');
+  } else {
+    userBookmarks.forEach(b => {
+      lines.push(`- (${b.tag}) ${b.title}: ${b.detail}`);
+    });
+    lines.push('');
+  }
+
+  lines.push('[SACRED TEXTS & LAW]');
   DATA.texts.forEach(item => {
-    lines.push(`- (${item.tradition.toUpperCase()}) ${item.source}`);
-    lines.push(`  Original: ${item.script}`);
-    lines.push(`  Translation: "${item.text}"`);
-    lines.push(`  Note: ${item.law}\n`);
-  });
-
-  lines.push('[DIETARY & SHARED TABLE RULES]');
-  DATA.dietary.forEach(d => {
-    lines.push(`- [${d.badge}] ${d.topic}: ${d.rule}`);
-    if (d.shared) lines.push(`  Shared Table: ${d.shared}`);
-  });
-
-  lines.push('\n[SHARED STORIES]');
-  DATA.stories.forEach(s => {
-    lines.push(`- ${s.title}: ${s.summary}`);
+    lines.push(`- (${item.tradition.toUpperCase()}) ${item.source}: "${item.text}"`);
   });
 
   const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
@@ -279,6 +457,26 @@ function exportAllDataToText() {
   a.click();
   URL.revokeObjectURL(url);
 }
+
+document.getElementById('add-note-btn').addEventListener('click', () => {
+  const titleEl = document.getElementById('note-title');
+  const bodyEl = document.getElementById('note-body');
+  const tradition = document.getElementById('note-tradition').value;
+  const title = titleEl.value.trim() || 'Untitled Note';
+  const body = bodyEl.value.trim();
+  if (!body) return;
+
+  userNotes.unshift({
+    title,
+    body,
+    tradition,
+    date: new Date().toLocaleDateString()
+  });
+  saveStorage();
+  titleEl.value = '';
+  bodyEl.value = '';
+  renderNotes();
+});
 
 document.getElementById('save-name-btn').addEventListener('click', () => {
   const val = document.getElementById('user-name-input').value.trim();
@@ -318,6 +516,8 @@ if (savedCoords) {
 }
 
 applyLanguage(currentLang);
+renderNotes();
+renderBookmarks();
 
 Promise.all([
   fetch('./data/texts.json').then(r => r.json()),
