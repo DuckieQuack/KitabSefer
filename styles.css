@@ -30,6 +30,21 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
 .brand h1 { font-size: 1.4rem; letter-spacing: 0.5px; }
 .subtitle { display: block; font-size: 0.8rem; color: var(--muted); }
 
@@ -129,13 +144,31 @@ body {
   align-items: center;
 }
 
-.welcome-controls input {
-  padding: 0.4rem 0.7rem;
+.welcome-controls input,
+.note-composer input,
+.note-composer textarea {
+  padding: 0.5rem 0.75rem;
   border-radius: 6px;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
+  font-family: inherit;
 }
+
+/* Note Composer */
+.note-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.note-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.note-form-row input { flex: 1; min-width: 200px; }
+.note-composer textarea { width: 100%; resize: vertical; }
+.note-composer .action-btn { align-self: flex-start; }
 
 main { max-width: 1000px; margin: 0 auto; padding: 1.25rem; }
 .tab-panel { display: none; }
@@ -191,6 +224,14 @@ main[data-filter="islam"] [data-tradition="jewish"] {
   padding: 1.1rem;
 }
 
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
 .card-tag {
   display: inline-block;
   font-size: 0.72rem;
@@ -198,11 +239,29 @@ main[data-filter="islam"] [data-tradition="jewish"] {
   text-transform: uppercase;
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
-  margin-bottom: 0.5rem;
 }
 .jewish-tag { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
 .islam-tag { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
 .both-tag { background: rgba(56, 189, 248, 0.2); color: #7dd3fc; }
+
+.mini-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+.mini-btn.saved {
+  border-color: #facc15;
+  color: #fde047;
+  background: rgba(250, 204, 21, 0.12);
+}
+.mini-btn.delete-btn:hover {
+  border-color: #f87171;
+  color: #fca5a5;
+}
 
 .script-line { font-size: 1.15rem; margin: 0.5rem 0; color: #e2e8f0; }
 .muted { color: var(--muted); font-size: 0.88rem; }
