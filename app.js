@@ -16,6 +16,11 @@ const I18N = {
     tab_calendar: 'Calendars',
     tab_dietary: 'Dietary & Table',
     tab_stories: 'Shared Stories',
+    welcome_title: 'Welcome to KitabSefer!',
+    welcome_prompt: 'What should we call you?',
+    name_placeholder: 'Enter your name...',
+    save_btn: 'Save',
+    skip_btn: 'Skip',
     prayer_heading: 'Daily Prayer & Times',
     gps_btn: 'Update GPS Location',
     zmanim_title: 'Halakhic Times',
@@ -40,6 +45,11 @@ const I18N = {
     tab_calendar: 'לוחות שנה',
     tab_dietary: 'כשרות ושולחן משותף',
     tab_stories: 'סיפורים משותפים',
+    welcome_title: 'ברוכים הבאים ל-KitabSefer!',
+    welcome_prompt: 'איך לקרוא לך?',
+    name_placeholder: 'הכנס את שמך...',
+    save_btn: 'שמור',
+    skip_btn: 'דלג',
     prayer_heading: 'זמני היום ותפילות',
     gps_btn: 'עדכן מיקום GPS',
     zmanim_title: 'זמני הלכה',
@@ -64,6 +74,11 @@ const I18N = {
     tab_calendar: 'التقويم',
     tab_dietary: 'الطعام والمائدة المشتركة',
     tab_stories: 'قصص مشتركة',
+    welcome_title: 'مرحباً بك في KitabSefer!',
+    welcome_prompt: 'بماذا تحب أن نناديك؟',
+    name_placeholder: 'أدخل اسمك...',
+    save_btn: 'حفظ',
+    skip_btn: 'تخطي',
     prayer_heading: 'مواقيت الصلاة والأزمنة',
     gps_btn: 'تحديث موقع GPS',
     zmanim_title: 'الأوقات الشرعية اليهودية',
@@ -77,8 +92,32 @@ const I18N = {
   }
 };
 
+const GREETINGS = {
+  en: name => `Shalom & Salam, ${name}!`,
+  he: name => `שלום וסלאם, ${name}!`,
+  ar: name => `أهلاً وسهلاً، ${name}!`
+};
+
 let currentLang = localStorage.getItem('kitabsefer_lang') || 'en';
 let DATA = { texts: [], dietary: [], stories: [] };
+
+function renderUserGreeting() {
+  const savedName = localStorage.getItem('kitabsefer_username');
+  const skipped = localStorage.getItem('kitabsefer_name_skipped');
+  const banner = document.getElementById('welcome-banner');
+  const greetingEl = document.getElementById('user-greeting');
+
+  if (savedName) {
+    banner.style.display = 'none';
+    const greetFn = GREETINGS[currentLang] || GREETINGS.en;
+    greetingEl.textContent = `${greetFn(savedName)} ✎`;
+    greetingEl.style.cursor = 'pointer';
+    greetingEl.title = 'Click to edit your name';
+  } else if (!skipped) {
+    banner.style.display = 'flex';
+    greetingEl.textContent = '';
+  }
+}
 
 function applyLanguage(lang) {
   currentLang = I18N[lang] ? lang : 'en';
@@ -97,8 +136,8 @@ function applyLanguage(lang) {
   });
 
   renderCalendars();
+  renderUserGreeting();
 }
-
 const langSelect = document.getElementById('lang-select');
 langSelect.value = currentLang;
 langSelect.addEventListener('change', e => applyLanguage(e.target.value));
@@ -121,6 +160,7 @@ if (savedFilter) {
   mainEl.setAttribute('data-filter', savedFilter);
   filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filterVal === savedFilter));
 }
+
 const tabBtns = document.querySelectorAll('.tab-btn');
 const tabPanels = document.querySelectorAll('.tab-panel');
 
@@ -200,9 +240,11 @@ function renderStories() {
 }
 
 function exportAllDataToText() {
+  const userName = localStorage.getItem('kitabsefer_username') || 'Guest';
   const lines = [
     '====================================',
     'KITABSEFER — OFFLINE DATA EXPORT',
+    `Prepared for: ${userName}`,
     `Generated: ${new Date().toLocaleString()}`,
     '====================================\n',
     `Active Filter: ${(localStorage.getItem('kitabsefer_filter') || 'both').toUpperCase()}`,
@@ -237,6 +279,23 @@ function exportAllDataToText() {
   a.click();
   URL.revokeObjectURL(url);
 }
+
+document.getElementById('save-name-btn').addEventListener('click', () => {
+  const val = document.getElementById('user-name-input').value.trim();
+  if (!val) return;
+  localStorage.setItem('kitabsefer_username', val);
+  renderUserGreeting();
+});
+
+document.getElementById('skip-name-btn').addEventListener('click', () => {
+  localStorage.setItem('kitabsefer_name_skipped', 'true');
+  document.getElementById('welcome-banner').style.display = 'none';
+});
+
+document.getElementById('user-greeting').addEventListener('click', () => {
+  document.getElementById('welcome-banner').style.display = 'flex';
+  document.getElementById('user-name-input').value = localStorage.getItem('kitabsefer_username') || '';
+});
 
 document.getElementById('text-search').addEventListener('input', e => renderTexts(e.target.value));
 document.getElementById('diet-search').addEventListener('input', e => renderDietary(e.target.value));
