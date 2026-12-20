@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1120" />
+  <title>KitabSefer — Dual-Tradition Study & Daily Guide</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>KitabSefer</h1>
+      <span class="subtitle">סֵפֶר • كِتَاب — Offline-Ready Companion</span>
+    </div>
+    <div class="header-actions">
+      <button id="export-txt-btn" class="action-btn" title="Download all data as a text file">Export (.txt)</button>
+      <div id="status-badge" class="badge">Offline Ready</div>
+    </div>
+  </header>
+
+  <!-- Global 3-State Filter Bar (Controls every page) -->
+  <section class="filter-bar" aria-label="Tradition Filter">
+    <span class="filter-label">Display:</span>
+    <div class="filter-group" role="group">
+      <button class="filter-btn active" data-filter-val="both">Both</button>
+      <button class="filter-btn" data-filter-val="jewish">Jewish</button>
+      <button class="filter-btn" data-filter-val="islam">Islam</button>
+    </div>
+  </section>
+
+  <!-- Page Navigation Tabs -->
+  <nav class="nav-tabs">
+    <button class="tab-btn active" data-tab="prayer">Prayer & Times</button>
+    <button class="tab-btn" data-tab="texts">Texts & Law</button>
+    <button class="tab-btn" data-tab="calendar">Calendars</button>
+    <button class="tab-btn" data-tab="dietary">Dietary & Table</button>
+    <button class="tab-btn" data-tab="stories">Shared Stories</button>
+  </nav>
+
+  <!-- Main Content Area controlled by data-filter="both|jewish|islam" -->
+  <main id="app-main" data-filter="both">
+
+    <!-- TAB 1: PRAYER & TIMES -->
+    <section id="tab-prayer" class="tab-panel active">
+      <div class="panel-top">
+        <h2>Daily Prayer & Times</h2>
+        <button id="locate-btn" class="action-btn">Update GPS Location</button>
+      </div>
+      <p id="location-display" class="muted">Calculating solar times...</p>
+      <div class="tradition-grid">
+        <article class="card" data-tradition="jewish">
+          <div class="card-tag jewish-tag">Jewish • Zmanim</div>
+          <h3>Halakhic Times</h3>
+          <p id="mizrach-bearing" class="muted"></p>
+          <ul id="zmanim-list" class="data-list"></ul>
+        </article>
+        <article class="card" data-tradition="islam">
+          <div class="card-tag islam-tag">Islam • Salah</div>
+          <h3>Daily Prayer Schedule</h3>
+          <p id="qibla-bearing" class="muted"></p>
+          <ul id="salah-list" class="data-list"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 2: TEXTS & LAW -->
+    <section id="tab-texts" class="tab-panel">
+      <div class="panel-top">
+        <h2>Sacred Texts & Legal Rulings</h2>
+        <input type="search" id="text-search" placeholder="Search Torah, Talmud, Quran, Fiqh..." />
+      </div>
+      <div id="texts-grid" class="tradition-grid"></div>
+    </section>
+
+    <!-- TAB 3: CALENDARS -->
+    <section id="tab-calendar" class="tab-panel">
+      <h2>Lunar & Sacred Calendars</h2>
+      <div class="tradition-grid">
+        <article class="card" data-tradition="jewish">
+          <div class="card-tag jewish-tag">Hebrew Calendar</div>
+          <h3 id="hebrew-date">Loading Hebrew Date...</h3>
+          <p><strong>Weekly Focus:</strong> Shabbat & Parashat Hashavua cycle</p>
+          <p class="muted">Tracks lunar months with leap-year adjustments so holidays align with seasons.</p>
+        </article>
+        <article class="card" data-tradition="islam">
+          <div class="card-tag islam-tag">Hijri Calendar</div>
+          <h3 id="hijri-date">Loading Hijri Date...</h3>
+          <p><strong>Sunnah Observance:</strong> Mondays, Thursdays & White Days (13th–15th)</p>
+          <p class="muted">Pure 12-month lunar calendar governing Ramadan, Hajj, and Eid observances.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 4: DIETARY & SHARED TABLE -->
+    <section id="tab-dietary" class="tab-panel">
+      <div class="panel-top">
+        <h2>Dietary & Shared Table Rules</h2>
+        <input type="search" id="diet-search" placeholder="Check food (e.g., meat, fish, wine, gelatin)..." />
+      </div>
+      <div id="dietary-grid" class="tradition-grid"></div>
+    </section>
+
+    <!-- TAB 5: SHARED STORIES -->
+    <section id="tab-stories" class="tab-panel">
+      <h2>Shared Heritage & Positive Narratives</h2>
+      <div id="stories-grid" class="tradition-grid"></div>
+    </section>
+
+  </main>
+
+  <script src="data/solar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
