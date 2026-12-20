@@ -82,5 +82,236 @@
     "topic": "Fast-Breaking Hospitality (Iftar & Break-Fast)",
     "rule": "Both traditions break fasts with water, dates, fruit, and light soups before a main meal.",
     "shared": "Medjool dates, herbal tea, lentil soup, and fresh fruit are shared staples across both communities."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Chicken & Turkey (Poultry)",
+    "rule": "Must come from non-predatory domestic birds slaughtered according to Shechita (Jewish) or Dhabihah (Islamic) laws with blood drained.",
+    "shared": "Kosher poultry satisfies both rules when prepared without dairy or alcohol."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Lamb & Mutton",
+    "rule": "Permitted in both traditions when slaughtered according to religious law; in Kashrut, the sciatic nerve and certain fats are removed.",
+    "shared": "Kosher lamb seasoned with herbs, garlic, and olive oil is universally shared-table friendly."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Pork, Bacon & Ham",
+    "rule": "Strictly forbidden in both Judaism (Deuteronomy 14:8) and Islam (Quran 2:173), including lard, pork gelatin, and pork-derived flavorings.",
+    "shared": "Complete agreement across both faiths—never served or used in cooking."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Beef & Veal",
+    "rule": "Permitted from kosher/halal-slaughtered cattle; Kashrut prohibits eating beef with dairy products and requires salting/soaking to remove blood.",
+    "shared": "Serve kosher beef dishes dairy-free (pareve sides) so both observant guests can eat."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Fish with Fins & Scales (Salmon, Tuna, Cod)",
+    "rule": "All fish must have both fins and removable scales; fish is pareve (neutral) and may be eaten with dairy, though not cooked directly with meat.",
+    "shared": "Fresh kosher-scaled fish is universally permitted in both traditions."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Seafood & Marine Life",
+    "rule": "Most Islamic legal schools permit all ocean creatures; the Hanafi school restricts seafood strictly to fish (excluding shrimp, crab, and lobster).",
+    "shared": "Choosing scaled fish (salmon, sea bass, trout) satisfies all Jewish and Islamic legal schools."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Rice, Quinoa & Lentils",
+    "rule": "Naturally kosher and halal once rinsed and inspected for insects; during Passover, Ashkenazi Jews avoid rice and legumes (kitniyot).",
+    "shared": "Year-round staple for shared meals outside of the 8 days of Passover."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Leafy Greens & Broccoli",
+    "rule": "Permitted in both faiths, though Kashrut requires careful washing and inspection to ensure no tiny insects remain on leaves or florets.",
+    "shared": "Pre-washed certified kosher produce saves prep time for mixed-faith dinners."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Vinegar (Apple Cider, White & Wine Vinegar)",
+    "rule": "Distilled white and apple cider vinegars are permitted in both; Kashrut requires kosher certification on wine vinegar, while Halal avoids wine residue.",
+    "shared": "Stick to lemon juice or apple cider vinegar for shared salad dressings."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Soy Sauce & Teriyaki",
+    "rule": "Naturally brewed soy sauce can contain trace alcohol from fermentation; Kashrut requires kosher certification, and many Muslims prefer alcohol-free tamari.",
+    "shared": "Certified Kosher, alcohol-free gluten-free tamari works smoothly for both."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Chalav Yisrael & Dairy Standards",
+    "rule": "Milk must come from kosher animals (cows, sheep, goats); stricter observance requires Jewish supervision from milking onward (Chalav Yisrael).",
+    "shared": "Serve dairy items separately from any meat dishes when hosting observant Jewish guests."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Whey, Casein & Lactose",
+    "rule": "Milk derivatives are halal if separated using microbial or halal enzymes rather than non-halal animal rennet.",
+    "shared": "Products labeled Kosher Pareve or Kosher Dairy (OU-D) with microbial enzymes are safe for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Chocolate & Cocoa",
+    "rule": "Pure cocoa is permitted in both; milk chocolate requires kosher dairy supervision, and filled chocolates may contain liqueur or non-kosher emulsifiers.",
+    "shared": "Dark chocolate certified Kosher Pareve and alcohol-free satisfies both traditions."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Ice Cream & Sorbet",
+    "rule": "Ice cream may contain animal-derived mono/diglycerides, gelatin stabilizers, or rum/bourbon flavorings.",
+    "shared": "Fruit sorbet certified Kosher Pareve and alcohol-free is an easy shared dessert."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Nuts, Seeds & Dried Fruit",
+    "rule": "Raw nuts, pumpkin seeds, dates, figs, and raisins are naturally permitted in both traditions (check dried fruit for non-kosher oil coatings).",
+    "shared": "A platter of Medjool dates, walnuts, almonds, and dried apricots is universally welcoming."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Coffee, Tea & Herbal Infusions",
+    "rule": "Unflavored coffee beans, black/green tea, and pure mint or chamomile tea are permitted in both faiths.",
+    "shared": "Avoid flavored syrups or creamers unless certified kosher and alcohol-free."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Intoxicants, Beer & Spirits",
+    "rule": "All alcoholic beverages and intoxicants are strictly forbidden in Islam (Quran 5:90), including cooking wine and beer-battered foods.",
+    "shared": "Serve sparkling water, pomegranate juice, or mint lemonade instead of wine or beer."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Grape Juice & Kiddush Beverages",
+    "rule": "Grape products require kosher certification from harvest to bottling; unfermented kosher grape juice fulfills ritual Kiddush blessings.",
+    "shared": "Certified kosher unfermented grape juice satisfies both Kiddush ritual rules and Halal alcohol prohibition."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Pasta & Noodles",
+    "rule": "Dry wheat semolina pasta made from flour and water is permitted in both faiths outside of Passover.",
+    "shared": "Pair pasta with marinara, roasted vegetables, or olive oil and garlic for a universal meal."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Yogurt & Labneh",
+    "rule": "Plain yogurt cultured from kosher/halal milk without gelatin thickeners is permitted in both (kept separate from meat in Kashrut).",
+    "shared": "Traditional strained labneh drizzled with olive oil and za'atar is great for vegetarian spreads."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Canned Beans & Chickpeas",
+    "rule": "Permitted in both traditions when processed on dedicated kosher equipment without animal fats.",
+    "shared": "Certified kosher canned chickpeas make fast, shared-table hummus or stews."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Gummy Candies & Vitamins",
+    "rule": "Conventional gummies use pork or non-kosher beef gelatin; kosher fish gelatin or pectin alternatives are widely available.",
+    "shared": "Pectin-based fruit chews certified Kosher Pareve work for both adults and kids."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Cooking Oils (Olive, Avocado, Canola)",
+    "rule": "Pure plant-based oils are kosher and halal; avoid cooking in reusable fryers that also fry non-kosher meat or shellfish.",
+    "shared": "Fresh olive or sunflower oil in clean cookware keeps shared dishes compliant."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Soup Broths & Bouillon",
+    "rule": "Meat broths require kosher/halal slaughter; vegetable bouillon cubes must be checked for animal-derived flavor enhancers.",
+    "shared": "Certified Kosher Pareve vegetable broth is the easiest base for shared soups."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Oats, Barley & Whole Grains",
+    "rule": "Permitted year-round in Islam and outside of Passover in Judaism (Passover requires specially supervised matzah grains).",
+    "shared": "Oatmeal with dates, cinnamon, and honey is a nourishing shared breakfast."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Mushrooms & Tofu",
+    "rule": "Fresh mushrooms and plain soy tofu are pareve (neutral) in Kashrut and naturally Halal.",
+    "shared": "Grilled portobello mushrooms or marinated tofu skewers are hearty meat-free options for both."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Spices, Herbs & Za'atar",
+    "rule": "Pure single-ingredient dried herbs, cumin, sumac, turmeric, and sesame seeds are permitted in both traditions.",
+    "shared": "Check spice blends for anti-caking additives or non-kosher cheese powders."
+  },
+  {
+    "tradition": "jewish",
+    "badge": "Kashrut",
+    "topic": "Bishul Yisrael (Cooked Foods)",
+    "rule": "Certain cooked dishes served at formal meals require an observant Jew to participate in lighting the stove or placing the pot on the fire.",
+    "shared": "Preparing raw salads, fruit platters, or certified kosher catering avoids kitchen status issues."
+  },
+  {
+    "tradition": "islam",
+    "badge": "Halal",
+    "topic": "Nutmeg & Fermented Beverages",
+    "rule": "Large intoxicating quantities of nutmeg are avoided in classical Fiqh, and beverages like kombucha must stay below intoxicating alcohol thresholds.",
+    "shared": "Freshly brewed iced tea or infused citrus water is always safe."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Potatoes, Sweet Potatoes & Root Vegetables",
+    "rule": "Universally permitted in both traditions year-round, including during Passover.",
+    "shared": "Roasted rosemary potatoes with olive oil are an effortless shared side dish."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Peanut Butter, Tahini & Nut Butters",
+    "rule": "Pure ground peanuts, almonds, or sesame seeds (tahini) without animal emulsifiers are permitted in both traditions.",
+    "shared": "Tahini sauce with lemon and garlic pairs well with almost every shared meal."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Baklava & Middle Eastern Pastries",
+    "rule": "Traditional phyllo pastries made with nuts, honey/sugar syrup, and butter or plant oil are permitted when baked without lard or alcohol flavorings.",
+    "shared": "Certified Kosher Pareve baklava made with walnut, pistachio, and honey syrup delights both tables."
+  },
+  {
+    "tradition": "both",
+    "badge": "Shared Table",
+    "topic": "Seltzer, Mineral Water & Fresh Juices",
+    "rule": "Unflavored sparkling water and 100% single-fruit juices (orange, apple, pomegranate) are universally permitted.",
+    "shared": "Avoid white or red grape juice unless certified kosher."
   }
 ]
