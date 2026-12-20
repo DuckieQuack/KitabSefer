@@ -1,0 +1,30 @@
+name: Populate 100 Entries Per File
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate 100 items per data JSON
+        run: python3 scripts/build_100.py
+
+      - name: Commit generated data files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add data/*.json
+          git commit -m "Populate 100 entries across texts, dietary, stories, and calendars" || exit 0
+          git push
