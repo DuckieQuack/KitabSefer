@@ -34,7 +34,7 @@ const I18N = {
     stories_heading: 'Shared Heritage & Positive Narratives',
     notes_heading: 'Personal Notes & Saved Bookmarks',
     notes_sub: 'Saved 100% offline on your device and included when you click Export (.txt).',
-    note_title_ph: 'Note title (e.g., Shabbat & Jumu\'ah reflection)...',
+    note_title_ph: 'Note title...',
     note_body_ph: 'Write your study note, prayer reminder, or recipe idea...',
     add_note_btn: 'Save Note',
     saved_notes_title: 'My Notes',
@@ -123,13 +123,15 @@ const GREETINGS = {
 };
 
 let currentLang = localStorage.getItem('kitabsefer_lang') || 'en';
-let DATA = { texts: [], dietary: [], stories: [] };
+let DATA = { texts: [], dietary: [], stories: [], calendars: [] };
 let userNotes = JSON.parse(localStorage.getItem('kitabsefer_notes') || '[]');
 let userBookmarks = JSON.parse(localStorage.getItem('kitabsefer_bookmarks') || '[]');
-
+let userStories = JSON.parse(localStorage.getItem('kitabsefer_user_stories') || '[]');
+const LIMITS = { texts: 24, dietary: 24, stories: 24, calendars: 24 };
 function saveStorage() {
   localStorage.setItem('kitabsefer_notes', JSON.stringify(userNotes));
   localStorage.setItem('kitabsefer_bookmarks', JSON.stringify(userBookmarks));
+  localStorage.setItem('kitabsefer_user_stories', JSON.stringify(userStories));
 }
 
 function isBookmarked(id) {
@@ -137,16 +139,21 @@ function isBookmarked(id) {
 }
 
 function toggleBookmark(item) {
-  const idx = userBookmarks.findIndex(b => b.id === item.id);
+  const idx = userBookmarks.findIndex(b => b.id === id);
   if (idx > -1) {
     userBookmarks.splice(idx, 1);
   } else {
     userBookmarks.unshift(item);
   }
   saveStorage();
+  renderAllLists();
+}
+
+function renderAllLists() {
   renderTexts(document.getElementById('text-search').value);
   renderDietary(document.getElementById('diet-search').value);
-  renderStories();
+  renderStories(document.getElementById('story-search').value);
+  renderCalendarEvents(document.getElementById('cal-search').value);
   renderBookmarks();
 }
 
@@ -187,6 +194,7 @@ function applyLanguage(lang) {
   renderCalendars();
   renderUserGreeting();
 }
+
 const langSelect = document.getElementById('lang-select');
 langSelect.value = currentLang;
 langSelect.addEventListener('change', e => applyLanguage(e.target.value));
@@ -244,115 +252,151 @@ function renderCalendars() {
     new Intl.DateTimeFormat(`${locale}-u-ca-islamic-umalqura`, { dateStyle: 'full' }).format(now);
 }
 
+function moreBtnHtml(id, total, shown) {
+  if (total <= shown) return '';
+  return `<div style="grid-column:1/-1; text-align:center; margin-top:0.5rem;">
+    <button id="${id}" class="action-btn">Show More (${total - shown} remaining)</button>
+  </div>`;
+}
 function renderTexts(query = '') {
   const q = query.toLowerCase();
-  const filtered = DATA.texts.filter(item =>
-    item.source.toLowerCase().includes(q) ||
-    item.text.toLowerCase().includes(q) ||
-    item.law.toLowerCase().includes(q)
+  const filtered = DATA.texts.filter(i =>
+    i.source.toLowerCase().includes(q) || i.text.toLowerCase().includes(q) || i.law.toLowerCase().includes(q)
   );
+  const visible = filtered.slice(0, LIMITS.texts);
   const grid = document.getElementById('texts-grid');
-  grid.innerHTML = filtered.map((item, idx) => {
-    const id = `text-${item.source}`;
-    const saved = isBookmarked(id);
-    return `
-      <article class="card" data-tradition="${item.tradition}">
-        <div class="card-top">
-          <div class="card-tag ${item.tradition}-tag">${item.source}</div>
-          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="text" data-bm-idx="${idx}">
-            ${saved ? '★ Saved' : '☆ Bookmark'}
-          </button>
-        </div>
-        <p class="script-line" dir="rtl">${item.script}</p>
-        <p><strong>"${item.text}"</strong></p>
-        <p class="muted" style="margin-top:0.4rem;">${item.law}</p>
-      </article>
-    `;
-  }).join('');
 
-  grid.querySelectorAll('[data-bm-type="text"]').forEach(btn => {
+  grid.innerHTML = visible.map((item, idx) => {
+    const saved = isBookmarked(`text-${item.source}`);
+    return `<article class="card" data-tradition="${item.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${item.tradition}-tag">${item.source}</div>
+        <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-text="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
+      </div>
+      <p class="script-line" dir="rtl">${item.script}</p>
+      <p><strong>"${item.text}"</strong></p>
+      <p class="muted" style="margin-top:0.4rem;">${item.law}</p>
+    </article>`;
+  }).join('') + moreBtnHtml('more-texts-btn', filtered.length, LIMITS.texts);
+
+  grid.querySelectorAll('[data-bm-text]').forEach(btn => {
     btn.addEventListener('click', () => {
-      const item = filtered[Number(btn.dataset.bmIdx)];
-      toggleBookmark({
-        id: `text-${item.source}`,
-        tradition: item.tradition,
-        tag: item.source,
-        title: item.text,
-        detail: item.law
-      });
+      const i = visible[Number(btn.dataset.bmText)];
+      toggleBookmark({ id: `text-${i.source}`, tradition: i.tradition, tag: i.source, title: i.text, detail: i.law });
     });
+  });
+  document.getElementById('more-texts-btn')?.addEventListener('click', () => {
+    LIMITS.texts += 24;
+    renderTexts(query);
+  });
+}
+
+function renderCalendarEvents(query = '') {
+  const q = query.toLowerCase();
+  const filtered = DATA.calendars.filter(c =>
+    c.name.toLowerCase().includes(q) || c.timing.toLowerCase().includes(q) || c.summary.toLowerCase().includes(q)
+  );
+  const visible = filtered.slice(0, LIMITS.calendars);
+  const grid = document.getElementById('calendar-events-grid');
+
+  grid.innerHTML = visible.map((c, idx) => {
+    const saved = isBookmarked(`cal-${c.name}`);
+    return `<article class="card" data-tradition="${c.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${c.tradition}-tag">${c.timing}</div>
+        <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-cal="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
+      </div>
+      <h3>${c.name}</h3>
+      <p class="muted" style="margin-top:0.4rem;">${c.summary}</p>
+    </article>`;
+  }).join('') + moreBtnHtml('more-cal-btn', filtered.length, LIMITS.calendars);
+
+  grid.querySelectorAll('[data-bm-cal]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const c = visible[Number(btn.dataset.bmCal)];
+      toggleBookmark({ id: `cal-${c.name}`, tradition: c.tradition, tag: c.timing, title: c.name, detail: c.summary });
+    });
+  });
+  document.getElementById('more-cal-btn')?.addEventListener('click', () => {
+    LIMITS.calendars += 24;
+    renderCalendarEvents(query);
   });
 }
 
 function renderDietary(query = '') {
   const q = query.toLowerCase();
   const filtered = DATA.dietary.filter(d =>
-    d.topic.toLowerCase().includes(q) ||
-    d.rule.toLowerCase().includes(q) ||
-    (d.shared && d.shared.toLowerCase().includes(q))
+    d.topic.toLowerCase().includes(q) || d.rule.toLowerCase().includes(q) || (d.shared && d.shared.toLowerCase().includes(q))
   );
+  const visible = filtered.slice(0, LIMITS.dietary);
   const grid = document.getElementById('dietary-grid');
-  grid.innerHTML = filtered.map((d, idx) => {
-    const id = `diet-${d.topic}`;
-    const saved = isBookmarked(id);
-    return `
-      <article class="card" data-tradition="${d.tradition}">
-        <div class="card-top">
-          <div class="card-tag ${d.tradition}-tag">${d.badge}</div>
-          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="diet" data-bm-idx="${idx}">
-            ${saved ? '★ Saved' : '☆ Bookmark'}
-          </button>
-        </div>
-        <h3>${d.topic}</h3>
-        <p style="margin-top:0.4rem;">${d.rule}</p>
-        ${d.shared ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${d.shared}</p>` : ''}
-      </article>
-    `;
-  }).join('');
 
-  grid.querySelectorAll('[data-bm-type="diet"]').forEach(btn => {
+  grid.innerHTML = visible.map((d, idx) => {
+    const saved = isBookmarked(`diet-${d.topic}`);
+    return `<article class="card" data-tradition="${d.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${d.tradition}-tag">${d.badge}</div>
+        <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-diet="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
+      </div>
+      <h3>${d.topic}</h3>
+      <p style="margin-top:0.4rem;">${d.rule}</p>
+      ${d.shared ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${d.shared}</p>` : ''}
+    </article>`;
+  }).join('') + moreBtnHtml('more-diet-btn', filtered.length, LIMITS.dietary);
+
+  grid.querySelectorAll('[data-bm-diet]').forEach(btn => {
     btn.addEventListener('click', () => {
-      const d = filtered[Number(btn.dataset.bmIdx)];
-      toggleBookmark({
-        id: `diet-${d.topic}`,
-        tradition: d.tradition,
-        tag: d.badge,
-        title: d.topic,
-        detail: d.rule
-      });
+      const d = visible[Number(btn.dataset.bmDiet)];
+      toggleBookmark({ id: `diet-${d.topic}`, tradition: d.tradition, tag: d.badge, title: d.topic, detail: d.rule });
     });
   });
+  document.getElementById('more-diet-btn')?.addEventListener('click', () => {
+    LIMITS.dietary += 24;
+    renderDietary(query);
+  });
 }
-function renderStories() {
+function renderStories(query = '') {
+  const q = query.toLowerCase();
+  const custom = userStories.map((s, realIdx) => ({ ...s, isUser: true, realIdx }))
+    .filter(s => s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q));
+  const builtIn = DATA.stories.map((s, realIdx) => ({ ...s, isUser: false, realIdx }))
+    .filter(s => s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q));
+  const combined = [...custom, ...builtIn];
+  const visible = combined.slice(0, LIMITS.stories);
   const grid = document.getElementById('stories-grid');
-  grid.innerHTML = DATA.stories.map((s, idx) => {
-    const id = `story-${s.title}`;
-    const saved = isBookmarked(id);
-    return `
-      <article class="card" data-tradition="${s.tradition}">
-        <div class="card-top">
-          <div class="card-tag both-tag">Shared Heritage</div>
-          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-type="story" data-bm-idx="${idx}">
-            ${saved ? '★ Saved' : '☆ Bookmark'}
-          </button>
-        </div>
-        <h3>${s.title}</h3>
-        <p style="margin-top:0.4rem;">${s.summary}</p>
-      </article>
-    `;
-  }).join('');
 
-  grid.querySelectorAll('[data-bm-type="story"]').forEach(btn => {
+  grid.innerHTML = visible.map((s, idx) => {
+    const saved = isBookmarked(`story-${s.title}`);
+    const label = s.isUser ? `Community Story • ${s.author || 'Guest'}` : 'Shared Heritage';
+    return `<article class="card" data-tradition="${s.tradition}">
+      <div class="card-top">
+        <div class="card-tag ${s.tradition}-tag">${label}</div>
+        <div style="display:flex; gap:0.4rem;">
+          <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-story="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
+          ${s.isUser ? `<button class="mini-btn delete-btn" data-del-story="${s.realIdx}">Delete</button>` : ''}
+        </div>
+      </div>
+      <h3>${s.title}</h3>
+      <p style="margin-top:0.4rem; white-space:pre-wrap;">${s.summary}</p>
+    </article>`;
+  }).join('') + moreBtnHtml('more-stories-btn', combined.length, LIMITS.stories);
+
+  grid.querySelectorAll('[data-bm-story]').forEach(btn => {
     btn.addEventListener('click', () => {
-      const s = DATA.stories[Number(btn.dataset.bmIdx)];
-      toggleBookmark({
-        id: `story-${s.title}`,
-        tradition: s.tradition,
-        tag: 'Shared Heritage',
-        title: s.title,
-        detail: s.summary
-      });
+      const s = visible[Number(btn.dataset.bmStory)];
+      toggleBookmark({ id: `story-${s.title}`, tradition: s.tradition, tag: 'Story', title: s.title, detail: s.summary });
     });
+  });
+  grid.querySelectorAll('[data-del-story]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      userStories.splice(Number(btn.dataset.delStory), 1);
+      saveStorage();
+      renderStories(query);
+    });
+  });
+  document.getElementById('more-stories-btn')?.addEventListener('click', () => {
+    LIMITS.stories += 24;
+    renderStories(query);
   });
 }
 
@@ -385,7 +429,7 @@ function renderNotes() {
 function renderBookmarks() {
   const grid = document.getElementById('bookmarks-grid');
   if (userBookmarks.length === 0) {
-    grid.innerHTML = '<p class="muted">Tap "☆ Bookmark" on any passage, dietary rule, or story to save it here.</p>';
+    grid.innerHTML = '<p class="muted">Tap "☆ Bookmark" on any card to save it here.</p>';
     return;
   }
   grid.innerHTML = userBookmarks.map((b, idx) => `
@@ -403,10 +447,7 @@ function renderBookmarks() {
     btn.addEventListener('click', () => {
       userBookmarks.splice(Number(btn.dataset.delBm), 1);
       saveStorage();
-      renderBookmarks();
-      renderTexts(document.getElementById('text-search').value);
-      renderDietary(document.getElementById('diet-search').value);
-      renderStories();
+      renderAllLists();
     });
   });
 }
@@ -419,36 +460,13 @@ function exportAllDataToText() {
     `Prepared for: ${userName}`,
     `Generated: ${new Date().toLocaleString()}`,
     '====================================\n',
-    `Active Filter: ${(localStorage.getItem('kitabsefer_filter') || 'both').toUpperCase()}`,
-    `Language: ${currentLang.toUpperCase()}`,
-    `Location: ${localStorage.getItem('kitabsefer_coords') || 'Binghamton, NY (Default)'}\n`,
-    '[MY PERSONAL NOTES]'
+    '[MY PERSONAL NOTES]',
+    ...(userNotes.length ? userNotes.map(n => `- [${n.tradition.toUpperCase()} | ${n.date}] ${n.title}: ${n.body}`) : ['None']),
+    '\n[MY POSTED STORIES]',
+    ...(userStories.length ? userStories.map(s => `- [${s.tradition.toUpperCase()}] ${s.title}: ${s.summary}`) : ['None']),
+    '\n[SAVED BOOKMARKS]',
+    ...(userBookmarks.length ? userBookmarks.map(b => `- (${b.tag}) ${b.title}: ${b.detail}`) : ['None'])
   ];
-
-  if (userNotes.length === 0) {
-    lines.push('No personal notes saved.\n');
-  } else {
-    userNotes.forEach(n => {
-      lines.push(`- [${n.tradition.toUpperCase()} | ${n.date}] ${n.title}`);
-      lines.push(`  ${n.body}\n`);
-    });
-  }
-
-  lines.push('[SAVED BOOKMARKS]');
-  if (userBookmarks.length === 0) {
-    lines.push('No bookmarks saved.\n');
-  } else {
-    userBookmarks.forEach(b => {
-      lines.push(`- (${b.tag}) ${b.title}: ${b.detail}`);
-    });
-    lines.push('');
-  }
-
-  lines.push('[SACRED TEXTS & LAW]');
-  DATA.texts.forEach(item => {
-    lines.push(`- (${item.tradition.toUpperCase()}) ${item.source}: "${item.text}"`);
-  });
-
   const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -458,20 +476,30 @@ function exportAllDataToText() {
   URL.revokeObjectURL(url);
 }
 
+document.getElementById('post-story-btn').addEventListener('click', () => {
+  const titleEl = document.getElementById('story-title-input');
+  const bodyEl = document.getElementById('story-body-input');
+  const tradition = document.getElementById('story-tradition-input').value;
+  if (!titleEl.value.trim() || !bodyEl.value.trim()) return;
+  userStories.unshift({
+    title: titleEl.value.trim(),
+    summary: bodyEl.value.trim(),
+    tradition,
+    author: localStorage.getItem('kitabsefer_username') || 'Guest',
+    date: new Date().toLocaleDateString()
+  });
+  saveStorage();
+  titleEl.value = '';
+  bodyEl.value = '';
+  renderStories(document.getElementById('story-search').value);
+});
+
 document.getElementById('add-note-btn').addEventListener('click', () => {
   const titleEl = document.getElementById('note-title');
   const bodyEl = document.getElementById('note-body');
   const tradition = document.getElementById('note-tradition').value;
-  const title = titleEl.value.trim() || 'Untitled Note';
-  const body = bodyEl.value.trim();
-  if (!body) return;
-
-  userNotes.unshift({
-    title,
-    body,
-    tradition,
-    date: new Date().toLocaleDateString()
-  });
+  if (!bodyEl.value.trim()) return;
+  userNotes.unshift({ title: titleEl.value.trim() || 'Untitled Note', body: bodyEl.value.trim(), tradition, date: new Date().toLocaleDateString() });
   saveStorage();
   titleEl.value = '';
   bodyEl.value = '';
@@ -495,8 +523,10 @@ document.getElementById('user-greeting').addEventListener('click', () => {
   document.getElementById('user-name-input').value = localStorage.getItem('kitabsefer_username') || '';
 });
 
-document.getElementById('text-search').addEventListener('input', e => renderTexts(e.target.value));
-document.getElementById('diet-search').addEventListener('input', e => renderDietary(e.target.value));
+document.getElementById('text-search').addEventListener('input', e => { LIMITS.texts = 24; renderTexts(e.target.value); });
+document.getElementById('cal-search').addEventListener('input', e => { LIMITS.calendars = 24; renderCalendarEvents(e.target.value); });
+document.getElementById('diet-search').addEventListener('input', e => { LIMITS.dietary = 24; renderDietary(e.target.value); });
+document.getElementById('story-search').addEventListener('input', e => { LIMITS.stories = 24; renderStories(e.target.value); });
 document.getElementById('export-txt-btn').addEventListener('click', exportAllDataToText);
 
 document.getElementById('locate-btn').addEventListener('click', () => {
@@ -509,11 +539,7 @@ document.getElementById('locate-btn').addEventListener('click', () => {
 });
 
 const savedCoords = JSON.parse(localStorage.getItem('kitabsefer_coords') || 'null');
-if (savedCoords) {
-  updatePrayerTimes(savedCoords.lat, savedCoords.lon, 'Saved GPS Location');
-} else {
-  updatePrayerTimes(42.0987, -75.9180, 'Binghamton, NY');
-}
+updatePrayerTimes(savedCoords ? savedCoords.lat : 42.0987, savedCoords ? savedCoords.lon : -75.9180, savedCoords ? 'Saved GPS Location' : 'Binghamton, NY');
 
 applyLanguage(currentLang);
 renderNotes();
@@ -522,10 +548,9 @@ renderBookmarks();
 Promise.all([
   fetch('./data/texts.json').then(r => r.json()),
   fetch('./data/dietary.json').then(r => r.json()),
-  fetch('./data/stories.json').then(r => r.json())
-]).then(([texts, dietary, stories]) => {
-  DATA = { texts, dietary, stories };
-  renderTexts();
-  renderDietary();
-  renderStories();
+  fetch('./data/stories.json').then(r => r.json()),
+  fetch('./data/calendars.json').then(r => r.json()).catch(() => [])
+]).then(([texts, dietary, stories, calendars]) => {
+  DATA = { texts, dietary, stories, calendars };
+  renderAllLists();
 }).catch(err => console.error('Offline data load error:', err));
