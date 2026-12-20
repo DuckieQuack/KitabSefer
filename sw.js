@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kitabsefer-v5';
+const CACHE_NAME = 'kitabsefer-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const ASSETS = [
   './app.js',
   './manifest.json',
   './privacy.html',
-  './icon-512.png',
+  './icon-512.jpg',
   './data/solar.js',
   './data/texts.json',
   './data/dietary.json',
