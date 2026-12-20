@@ -129,6 +129,11 @@ let userBookmarks = JSON.parse(localStorage.getItem('kitabsefer_bookmarks') || '
 let userStories = JSON.parse(localStorage.getItem('kitabsefer_user_stories') || '[]');
 let activeTextChip = 'all';
 const LIMITS = { texts: 24, dietary: 24, stories: 24, calendars: 24 };
+function tField(obj, field) {
+  if (currentLang === 'en') return obj[field] || '';
+  return obj[`${field}_${currentLang}`] || obj[field] || '';
+}
+
 function saveStorage() {
   localStorage.setItem('kitabsefer_notes', JSON.stringify(userNotes));
   localStorage.setItem('kitabsefer_bookmarks', JSON.stringify(userBookmarks));
@@ -194,6 +199,7 @@ function applyLanguage(lang) {
 
   renderCalendars();
   renderUserGreeting();
+  renderAllLists();
 }
 
 const langSelect = document.getElementById('lang-select');
@@ -262,7 +268,9 @@ function moreBtnHtml(id, total, shown) {
 function renderTexts(query = '') {
   const q = query.toLowerCase();
   const filtered = DATA.texts.filter(i => {
-    const matchesQuery = i.source.toLowerCase().includes(q) || i.text.toLowerCase().includes(q) || i.law.toLowerCase().includes(q);
+    const txt = tField(i, 'text');
+    const law = tField(i, 'law');
+    const matchesQuery = i.source.toLowerCase().includes(q) || txt.toLowerCase().includes(q) || law.toLowerCase().includes(q);
     if (!matchesQuery) return false;
     const src = i.source.toLowerCase();
     if (activeTextChip === 'torah') return i.tradition === 'jewish' && (src.includes('torah') || src.includes('psalms') || src.includes('deuteronomy') || src.includes('leviticus') || src.includes('exodus') || src.includes('proverbs') || src.includes('micah'));
@@ -277,21 +285,23 @@ function renderTexts(query = '') {
 
   grid.innerHTML = visible.map((item, idx) => {
     const saved = isBookmarked(`text-${item.source}`);
+    const txt = tField(item, 'text');
+    const law = tField(item, 'law');
     return `<article class="card" data-tradition="${item.tradition}">
       <div class="card-top">
         <div class="card-tag ${item.tradition}-tag">${item.source}</div>
         <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-text="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
       </div>
       <p class="script-line" dir="rtl">${item.script}</p>
-      <p><strong>"${item.text}"</strong></p>
-      <p class="muted" style="margin-top:0.4rem;">${item.law}</p>
+      <p><strong>"${txt}"</strong></p>
+      <p class="muted" style="margin-top:0.4rem;">${law}</p>
     </article>`;
   }).join('') + moreBtnHtml('more-texts-btn', filtered.length, LIMITS.texts);
 
   grid.querySelectorAll('[data-bm-text]').forEach(btn => {
     btn.addEventListener('click', () => {
       const i = visible[Number(btn.dataset.bmText)];
-      toggleBookmark({ id: `text-${i.source}`, tradition: i.tradition, tag: i.source, title: i.text, detail: i.law });
+      toggleBookmark({ id: `text-${i.source}`, tradition: i.tradition, tag: i.source, title: tField(i, 'text'), detail: tField(i, 'law') });
     });
   });
   document.getElementById('more-texts-btn')?.addEventListener('click', () => {
@@ -313,7 +323,7 @@ document.querySelectorAll('#text-chips [data-chip]').forEach(chip => {
 function renderCalendarEvents(query = '') {
   const q = query.toLowerCase();
   const filtered = DATA.calendars.filter(c =>
-    c.name.toLowerCase().includes(q) || c.timing.toLowerCase().includes(q) || c.summary.toLowerCase().includes(q)
+    tField(c, 'name').toLowerCase().includes(q) || tField(c, 'timing').toLowerCase().includes(q) || tField(c, 'summary').toLowerCase().includes(q)
   );
   const visible = filtered.slice(0, LIMITS.calendars);
   const grid = document.getElementById('calendar-events-grid');
@@ -322,18 +332,18 @@ function renderCalendarEvents(query = '') {
     const saved = isBookmarked(`cal-${c.name}`);
     return `<article class="card" data-tradition="${c.tradition}">
       <div class="card-top">
-        <div class="card-tag ${c.tradition}-tag">${c.timing}</div>
+        <div class="card-tag ${c.tradition}-tag">${tField(c, 'timing')}</div>
         <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-cal="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
       </div>
-      <h3>${c.name}</h3>
-      <p class="muted" style="margin-top:0.4rem;">${c.summary}</p>
+      <h3>${tField(c, 'name')}</h3>
+      <p class="muted" style="margin-top:0.4rem;">${tField(c, 'summary')}</p>
     </article>`;
   }).join('') + moreBtnHtml('more-cal-btn', filtered.length, LIMITS.calendars);
 
   grid.querySelectorAll('[data-bm-cal]').forEach(btn => {
     btn.addEventListener('click', () => {
       const c = visible[Number(btn.dataset.bmCal)];
-      toggleBookmark({ id: `cal-${c.name}`, tradition: c.tradition, tag: c.timing, title: c.name, detail: c.summary });
+      toggleBookmark({ id: `cal-${c.name}`, tradition: c.tradition, tag: tField(c, 'timing'), title: tField(c, 'name'), detail: tField(c, 'summary') });
     });
   });
   document.getElementById('more-cal-btn')?.addEventListener('click', () => {
@@ -345,28 +355,29 @@ function renderCalendarEvents(query = '') {
 function renderDietary(query = '') {
   const q = query.toLowerCase();
   const filtered = DATA.dietary.filter(d =>
-    d.topic.toLowerCase().includes(q) || d.rule.toLowerCase().includes(q) || (d.shared && d.shared.toLowerCase().includes(q))
+    tField(d, 'topic').toLowerCase().includes(q) || tField(d, 'rule').toLowerCase().includes(q) || tField(d, 'shared').toLowerCase().includes(q)
   );
   const visible = filtered.slice(0, LIMITS.dietary);
   const grid = document.getElementById('dietary-grid');
 
   grid.innerHTML = visible.map((d, idx) => {
     const saved = isBookmarked(`diet-${d.topic}`);
+    const sharedTxt = tField(d, 'shared');
     return `<article class="card" data-tradition="${d.tradition}">
       <div class="card-top">
         <div class="card-tag ${d.tradition}-tag">${d.badge}</div>
         <button class="mini-btn ${saved ? 'saved' : ''}" data-bm-diet="${idx}">${saved ? '★ Saved' : '☆ Bookmark'}</button>
       </div>
-      <h3>${d.topic}</h3>
-      <p style="margin-top:0.4rem;">${d.rule}</p>
-      ${d.shared ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${d.shared}</p>` : ''}
+      <h3>${tField(d, 'topic')}</h3>
+      <p style="margin-top:0.4rem;">${tField(d, 'rule')}</p>
+      ${sharedTxt ? `<p class="muted" style="margin-top:0.5rem;"><strong>Shared Table:</strong> ${sharedTxt}</p>` : ''}
     </article>`;
   }).join('') + moreBtnHtml('more-diet-btn', filtered.length, LIMITS.dietary);
 
   grid.querySelectorAll('[data-bm-diet]').forEach(btn => {
     btn.addEventListener('click', () => {
       const d = visible[Number(btn.dataset.bmDiet)];
-      toggleBookmark({ id: `diet-${d.topic}`, tradition: d.tradition, tag: d.badge, title: d.topic, detail: d.rule });
+      toggleBookmark({ id: `diet-${d.topic}`, tradition: d.tradition, tag: d.badge, title: tField(d, 'topic'), detail: tField(d, 'rule') });
     });
   });
   document.getElementById('more-diet-btn')?.addEventListener('click', () => {
@@ -379,7 +390,7 @@ function renderStories(query = '') {
   const custom = userStories.map((s, realIdx) => ({ ...s, isUser: true, realIdx }))
     .filter(s => s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q));
   const builtIn = DATA.stories.map((s, realIdx) => ({ ...s, isUser: false, realIdx }))
-    .filter(s => s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q));
+    .filter(s => tField(s, 'title').toLowerCase().includes(q) || tField(s, 'summary').toLowerCase().includes(q));
   const combined = [...custom, ...builtIn];
   const visible = combined.slice(0, LIMITS.stories);
   const grid = document.getElementById('stories-grid');
@@ -387,6 +398,8 @@ function renderStories(query = '') {
   grid.innerHTML = visible.map((s, idx) => {
     const saved = isBookmarked(`story-${s.title}`);
     const label = s.isUser ? `Community Story • ${s.author || 'Guest'}` : 'Shared Heritage';
+    const title = s.isUser ? s.title : tField(s, 'title');
+    const summary = s.isUser ? s.summary : tField(s, 'summary');
     return `<article class="card" data-tradition="${s.tradition}">
       <div class="card-top">
         <div class="card-tag ${s.tradition}-tag">${label}</div>
@@ -395,15 +408,15 @@ function renderStories(query = '') {
           ${s.isUser ? `<button class="mini-btn delete-btn" data-del-story="${s.realIdx}">Delete</button>` : ''}
         </div>
       </div>
-      <h3>${s.title}</h3>
-      <p style="margin-top:0.4rem; white-space:pre-wrap;">${s.summary}</p>
+      <h3>${title}</h3>
+      <p style="margin-top:0.4rem; white-space:pre-wrap;">${summary}</p>
     </article>`;
   }).join('') + moreBtnHtml('more-stories-btn', combined.length, LIMITS.stories);
 
   grid.querySelectorAll('[data-bm-story]').forEach(btn => {
     btn.addEventListener('click', () => {
       const s = visible[Number(btn.dataset.bmStory)];
-      toggleBookmark({ id: `story-${s.title}`, tradition: s.tradition, tag: 'Story', title: s.title, detail: s.summary });
+      toggleBookmark({ id: `story-${s.title}`, tradition: s.tradition, tag: 'Story', title: s.isUser ? s.title : tField(s, 'title'), detail: s.isUser ? s.summary : tField(s, 'summary') });
     });
   });
   grid.querySelectorAll('[data-del-story]').forEach(btn => {
