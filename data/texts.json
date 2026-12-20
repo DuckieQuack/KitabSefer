@@ -40,5 +40,47 @@
     "script": "وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
     "text": "And whoever saves one life—it is as if he had saved mankind entirely.",
     "law": "Core principle establishing the sanctity of human life (paralleled in Mishnah Sanhedrin 4:5)."
+  },
+  {
+    "tradition": "jewish",
+    "source": "Pirkei Avot 1:14",
+    "script": "אִם אֵין אֲנִי לִי מִי לִי וּכְשֶׁאֲנִי לְעַצְמִי מָה אֲנִי",
+    "text": "If I am not for myself, who will be for me? And when I am only for myself, what am I?",
+    "law": "Teaches balance between personal responsibility and service to others."
+  },
+  {
+    "tradition": "islam",
+    "source": "Quran • Surah Al-Hujurat 49:13",
+    "script": "وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا",
+    "text": "And We made you peoples and tribes that you may know one another.",
+    "law": "Establishes human diversity as an invitation to mutual understanding and respect."
+  },
+  {
+    "tradition": "jewish",
+    "source": "Deuteronomy 16:20",
+    "script": "צֶדֶק צֶדֶק תִּרְדֹּף",
+    "text": "Justice, justice shall you pursue.",
+    "law": "Mandates impartial courts, honest weights, and fair treatment for every person."
+  },
+  {
+    "tradition": "islam",
+    "source": "Quran • Surah An-Nisa 4:135",
+    "script": "كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ",
+    "text": "Stand out firmly for justice, as witnesses to Allah, even if it be against yourselves.",
+    "law": "Requires strict impartiality and truthfulness in testimony and legal dealings."
+  },
+  {
+    "tradition": "jewish",
+    "source": "Proverbs 3:17",
+    "script": "דְּרָכֶיהָ דַרְכֵי נֹעַם וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם",
+    "text": "Her ways are ways of pleasantness, and all her paths are peace.",
+    "law": "Used by sages to ensure legal rulings foster harmony and human dignity."
+  },
+  {
+    "tradition": "islam",
+    "source": "Quran • Surah Al-Baqarah 2:261",
+    "script": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ",
+    "text": "The example of those who spend their wealth in the way of Allah is like a seed that grows seven spikes.",
+    "law": "Encourages voluntary charity (Sadaqah) alongside obligatory Zakat."
   }
 ]
