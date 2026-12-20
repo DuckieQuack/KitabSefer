@@ -30,7 +30,6 @@
     </div>
   </header>
 
-  <!-- Global 3-State Filter Bar (Controls every page) -->
   <section class="filter-bar" aria-label="Tradition Filter">
     <span class="filter-label" data-i18n="display_label">Display:</span>
     <div class="filter-group" role="group">
@@ -40,7 +39,6 @@
     </div>
   </section>
 
-  <!-- Page Navigation Tabs -->
   <nav class="nav-tabs">
     <button class="tab-btn active" data-tab="prayer" data-i18n="tab_prayer">Prayer & Times</button>
     <button class="tab-btn" data-tab="texts" data-i18n="tab_texts">Texts & Law</button>
@@ -50,7 +48,6 @@
     <button class="tab-btn" data-tab="notes" data-i18n="tab_notes">Notes & Bookmarks</button>
   </nav>
 
-  <!-- Friendly Optional Welcome Card -->
   <section id="welcome-banner" class="welcome-card" style="display:none;">
     <p><strong data-i18n="welcome_title">Welcome to KitabSefer!</strong> <span data-i18n="welcome_prompt">What should we call you?</span></p>
     <div class="welcome-controls">
@@ -60,7 +57,6 @@
     </div>
   </section>
 
-  <!-- Main Content Area controlled by data-filter="both|jewish|islam" -->
   <main id="app-main" data-filter="both">
 
     <!-- TAB 1: PRAYER & TIMES -->
@@ -94,24 +90,26 @@
       </div>
       <div id="texts-grid" class="tradition-grid"></div>
     </section>
-
     <!-- TAB 3: CALENDARS -->
     <section id="tab-calendar" class="tab-panel">
-      <h2 data-i18n="calendar_heading">Lunar & Sacred Calendars</h2>
+      <div class="panel-top">
+        <h2 data-i18n="calendar_heading">Lunar & Sacred Calendars</h2>
+        <input type="search" id="cal-search" placeholder="Search holidays, fasts, or months..." />
+      </div>
       <div class="tradition-grid">
         <article class="card" data-tradition="jewish">
-          <div class="card-tag jewish-tag">Hebrew Calendar</div>
+          <div class="card-tag jewish-tag">Today • Hebrew Calendar</div>
           <h3 id="hebrew-date">Loading Hebrew Date...</h3>
-          <p><strong>Weekly Focus:</strong> Shabbat & Parashat Hashavua cycle</p>
-          <p class="muted">Tracks lunar months with leap-year adjustments so holidays align with seasons.</p>
+          <p class="muted" style="margin-top:0.35rem;">Lunisolar calendar aligning lunar months with solar seasons.</p>
         </article>
         <article class="card" data-tradition="islam">
-          <div class="card-tag islam-tag">Hijri Calendar</div>
+          <div class="card-tag islam-tag">Today • Hijri Calendar</div>
           <h3 id="hijri-date">Loading Hijri Date...</h3>
-          <p><strong>Sunnah Observance:</strong> Mondays, Thursdays & White Days (13th–15th)</p>
-          <p class="muted">Pure 12-month lunar calendar governing Ramadan, Hajj, and Eid observances.</p>
+          <p class="muted" style="margin-top:0.35rem;">Pure 12-month lunar calendar governing Ramadan, Hajj, and Eid.</p>
         </article>
       </div>
+      <h3 style="margin-top:1.5rem;">Sacred Observances, Holidays & Fast Days</h3>
+      <div id="calendar-events-grid" class="tradition-grid"></div>
     </section>
 
     <!-- TAB 4: DIETARY & SHARED TABLE -->
@@ -125,7 +123,22 @@
 
     <!-- TAB 5: SHARED STORIES -->
     <section id="tab-stories" class="tab-panel">
-      <h2 data-i18n="stories_heading">Shared Heritage & Positive Narratives</h2>
+      <div class="panel-top">
+        <h2 data-i18n="stories_heading">Shared Heritage & Positive Narratives</h2>
+        <input type="search" id="story-search" placeholder="Search stories & history..." />
+      </div>
+      <div class="card note-composer" style="margin-top:0.75rem;">
+        <div class="note-form-row">
+          <input type="text" id="story-title-input" placeholder="Story title (e.g., Our shared Shabbat & Iftar dinner)..." maxlength="80" />
+          <select id="story-tradition-input" class="action-btn">
+            <option value="both">Both / Shared</option>
+            <option value="jewish">Jewish</option>
+            <option value="islam">Islam</option>
+          </select>
+        </div>
+        <textarea id="story-body-input" rows="3" placeholder="Share a positive story, tradition, or reflection..."></textarea>
+        <button id="post-story-btn" class="action-btn">Post Story</button>
+      </div>
       <div id="stories-grid" class="tradition-grid"></div>
     </section>
 
@@ -133,10 +146,9 @@
     <section id="tab-notes" class="tab-panel">
       <h2 data-i18n="notes_heading">Personal Notes & Saved Bookmarks</h2>
       <p class="muted" style="margin-top:0.25rem;" data-i18n="notes_sub">Saved 100% offline on your device and included when you click Export (.txt).</p>
-
       <div class="card note-composer" style="margin-top:1rem;">
         <div class="note-form-row">
-          <input type="text" id="note-title" data-i18n-placeholder="note_title_ph" placeholder="Note title (e.g., Shabbat & Jumu'ah reflection)..." />
+          <input type="text" id="note-title" data-i18n-placeholder="note_title_ph" placeholder="Note title..." />
           <select id="note-tradition" class="action-btn">
             <option value="both">Both / Shared</option>
             <option value="jewish">Jewish</option>
@@ -146,10 +158,8 @@
         <textarea id="note-body" rows="3" data-i18n-placeholder="note_body_ph" placeholder="Write your study note, prayer reminder, or recipe idea..."></textarea>
         <button id="add-note-btn" class="action-btn" data-i18n="add_note_btn">Save Note</button>
       </div>
-
       <h3 style="margin-top:1.5rem;" data-i18n="saved_notes_title">My Notes</h3>
       <div id="notes-grid" class="tradition-grid"></div>
-
       <h3 style="margin-top:1.5rem;" data-i18n="saved_bookmarks_title">Bookmarked Passages & Rules</h3>
       <div id="bookmarks-grid" class="tradition-grid"></div>
     </section>
