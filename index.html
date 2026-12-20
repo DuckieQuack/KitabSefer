@@ -47,6 +47,7 @@
     <button class="tab-btn" data-tab="calendar" data-i18n="tab_calendar">Calendars</button>
     <button class="tab-btn" data-tab="dietary" data-i18n="tab_dietary">Dietary & Table</button>
     <button class="tab-btn" data-tab="stories" data-i18n="tab_stories">Shared Stories</button>
+    <button class="tab-btn" data-tab="notes" data-i18n="tab_notes">Notes & Bookmarks</button>
   </nav>
 
   <!-- Friendly Optional Welcome Card -->
@@ -126,6 +127,31 @@
     <section id="tab-stories" class="tab-panel">
       <h2 data-i18n="stories_heading">Shared Heritage & Positive Narratives</h2>
       <div id="stories-grid" class="tradition-grid"></div>
+    </section>
+
+    <!-- TAB 6: PERSONAL NOTES & BOOKMARKS -->
+    <section id="tab-notes" class="tab-panel">
+      <h2 data-i18n="notes_heading">Personal Notes & Saved Bookmarks</h2>
+      <p class="muted" style="margin-top:0.25rem;" data-i18n="notes_sub">Saved 100% offline on your device and included when you click Export (.txt).</p>
+
+      <div class="card note-composer" style="margin-top:1rem;">
+        <div class="note-form-row">
+          <input type="text" id="note-title" data-i18n-placeholder="note_title_ph" placeholder="Note title (e.g., Shabbat & Jumu'ah reflection)..." />
+          <select id="note-tradition" class="action-btn">
+            <option value="both">Both / Shared</option>
+            <option value="jewish">Jewish</option>
+            <option value="islam">Islam</option>
+          </select>
+        </div>
+        <textarea id="note-body" rows="3" data-i18n-placeholder="note_body_ph" placeholder="Write your study note, prayer reminder, or recipe idea..."></textarea>
+        <button id="add-note-btn" class="action-btn" data-i18n="add_note_btn">Save Note</button>
+      </div>
+
+      <h3 style="margin-top:1.5rem;" data-i18n="saved_notes_title">My Notes</h3>
+      <div id="notes-grid" class="tradition-grid"></div>
+
+      <h3 style="margin-top:1.5rem;" data-i18n="saved_bookmarks_title">Bookmarked Passages & Rules</h3>
+      <div id="bookmarks-grid" class="tradition-grid"></div>
     </section>
 
   </main>
