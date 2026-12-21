@@ -1,6 +1,6 @@
 {
   "name": "kitabsefer",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Offline-first Islamic and Jewish scripture, prayer, and study companion by Wahull LLC.",
   "main": "main.js",
   "author": {
