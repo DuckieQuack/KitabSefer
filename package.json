@@ -1,0 +1,58 @@
+{
+  "name": "kitabsefer",
+  "version": "1.0.0",
+  "description": "Offline-first Islamic and Jewish scripture, prayer, and study companion by Wahull LLC.",
+  "main": "main.js",
+  "author": {
+    "name": "Wahull LLC",
+    "email": "Wahull.ent@gmail.com"
+  },
+  "license": "PROPRIETARY",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.wahull.kitabsefer",
+    "productName": "KitabSefer",
+    "copyright": "Copyright © 2026 Wahull LLC",
+    "files": [
+      "main.js",
+      "index.html",
+      "privacy.html",
+      "app.js",
+      "styles.css",
+      "manifest.json",
+      "icon-512.png",
+      "data/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "runAfterFinish": true
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "icon-512.png",
+      "category": "public.app-category.reference"
+    },
+    "linux": {
+      "target": [
+        "deb",
+        "AppImage"
+      ],
+      "icon": "icon-512.png",
+      "category": "Education",
+      "maintainer": "Wahull LLC <Wahull.ent@gmail.com>"
+    }
+  }
+}
