@@ -1,9 +1,10 @@
-const CACHE_NAME = 'kitabsefer-v13';
+const CACHE_NAME = 'kitabsefer-v14';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
+  './cloud-sync.js',
   './manifest.json',
   './privacy.html',
   './icon-512.png',
