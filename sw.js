@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kitabsefer-v14';
+const CACHE_NAME = 'kitabsefer-v15';
 const ASSETS = [
   './',
   './index.html',
